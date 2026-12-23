@@ -1,0 +1,3208 @@
+{
+  "CLUBS": {
+    "persija": {
+      "name": "Persija Jakarta",
+      "short": "PERSIJA",
+      "c1": "#e8471d",
+      "c2": "#ffffff",
+      "pat": "plain"
+    },
+    "persib": {
+      "name": "Persib Bandung",
+      "short": "PERSIB",
+      "c1": "#1546b3",
+      "c2": "#ffffff",
+      "pat": "plain"
+    },
+    "arema": {
+      "name": "Arema",
+      "short": "AREMA",
+      "c1": "#1e3a8a",
+      "c2": "#60a5fa",
+      "pat": "stripes",
+      "note": "termasuk Arema Malang, Arema Indonesia, Arema Cronus & Arema FC"
+    },
+    "persebaya": {
+      "name": "Persebaya Surabaya",
+      "short": "PERSEBAYA",
+      "c1": "#0f7a3c",
+      "c2": "#ffffff",
+      "pat": "plain",
+      "note": "termasuk Persebaya 1927"
+    },
+    "psm": {
+      "name": "PSM Makassar",
+      "short": "PSM",
+      "c1": "#8b1a1a",
+      "c2": "#f3d38b",
+      "pat": "plain"
+    },
+    "persipura": {
+      "name": "Persipura Jayapura",
+      "short": "PERSIPURA",
+      "c1": "#d71920",
+      "c2": "#111111",
+      "pat": "halves"
+    },
+    "bali": {
+      "name": "Bali United",
+      "short": "BALI UTD",
+      "c1": "#c8102e",
+      "c2": "#111111",
+      "pat": "sleeves",
+      "note": "Bali United sejak 2015"
+    },
+    "sriwijaya": {
+      "name": "Sriwijaya FC",
+      "short": "SRIWIJAYA",
+      "c1": "#f6c700",
+      "c2": "#0b7a3b",
+      "pat": "sleeves"
+    },
+    "bhayangkara": {
+      "name": "Bhayangkara FC",
+      "short": "BHAYANGKARA",
+      "c1": "#0c2340",
+      "c2": "#c9a227",
+      "pat": "sash",
+      "note": "termasuk Bhayangkara Surabaya United, Bhayangkara FC & Bhayangkara Presisi"
+    },
+    "borneo": {
+      "name": "Borneo FC",
+      "short": "BORNEO",
+      "c1": "#f47b20",
+      "c2": "#111111",
+      "pat": "plain",
+      "note": "termasuk Pusamania Borneo FC"
+    },
+    "madura": {
+      "name": "Madura United",
+      "short": "MADURA UTD",
+      "c1": "#c0392b",
+      "c2": "#ffffff",
+      "pat": "sash",
+      "note": "Madura United sejak 2016"
+    },
+    "persik": {
+      "name": "Persik Kediri",
+      "short": "PERSIK",
+      "c1": "#6b2fa0",
+      "c2": "#ffffff",
+      "pat": "plain"
+    },
+    "psis": {
+      "name": "PSIS Semarang",
+      "short": "PSIS",
+      "c1": "#1d4ed8",
+      "c2": "#ffffff",
+      "pat": "stripes"
+    },
+    "persela": {
+      "name": "Persela Lamongan",
+      "short": "PERSELA",
+      "c1": "#38bdf8",
+      "c2": "#ffffff",
+      "pat": "plain"
+    },
+    "mitra": {
+      "name": "Mitra Kukar",
+      "short": "MITRA KUKAR",
+      "c1": "#dc2626",
+      "c2": "#facc15",
+      "pat": "hoop"
+    },
+    "semenpadang": {
+      "name": "Semen Padang",
+      "short": "SEMEN PADANG",
+      "c1": "#b91c1c",
+      "c2": "#111111",
+      "pat": "plain"
+    },
+    "barito": {
+      "name": "Barito Putera",
+      "short": "BARITO",
+      "c1": "#facc15",
+      "c2": "#1e3a8a",
+      "pat": "sleeves"
+    },
+    "pelitajaya": {
+      "name": "Pelita Jaya",
+      "short": "PELITA JAYA",
+      "c1": "#facc15",
+      "c2": "#16a34a",
+      "pat": "stripes",
+      "note": "termasuk Pelita Solo, Pelita Krakatau Steel, Pelita Jaya Karawang & Pelita Bandung Raya"
+    },
+    "persita": {
+      "name": "Persita Tangerang",
+      "short": "PERSITA",
+      "c1": "#7c3aed",
+      "c2": "#ffffff",
+      "pat": "stripes"
+    },
+    "pss": {
+      "name": "PSS Sleman",
+      "short": "PSS",
+      "c1": "#166534",
+      "c2": "#ffffff",
+      "pat": "stripes"
+    },
+    "dewa": {
+      "name": "Dewa United",
+      "short": "DEWA UTD",
+      "c1": "#111827",
+      "c2": "#d4a017",
+      "pat": "plain"
+    },
+    "persis": {
+      "name": "Persis Solo",
+      "short": "PERSIS",
+      "c1": "#b91c1c",
+      "c2": "#ffffff",
+      "pat": "plain"
+    },
+    "malut": {
+      "name": "Malut United",
+      "short": "MALUT UTD",
+      "c1": "#dc2626",
+      "c2": "#111111",
+      "pat": "sash"
+    },
+    "psms": {
+      "name": "PSMS Medan",
+      "short": "PSMS",
+      "c1": "#15803d",
+      "c2": "#ffffff",
+      "pat": "plain"
+    },
+    "persiba": {
+      "name": "Persiba Balikpapan",
+      "short": "PERSIBA",
+      "c1": "#2563eb",
+      "c2": "#ffffff",
+      "pat": "hoop"
+    },
+    "petrokimia": {
+      "name": "Petrokimia Putra",
+      "short": "PETROKIMIA",
+      "c1": "#eab308",
+      "c2": "#15803d",
+      "pat": "plain"
+    },
+    "bandungraya": {
+      "name": "Bandung Raya",
+      "short": "BANDUNG RAYA",
+      "c1": "#0e7490",
+      "c2": "#ffffff",
+      "pat": "stripes",
+      "note": "Mastrans Bandung Raya (1995–1997)"
+    },
+    "persikabo": {
+      "name": "Persikabo",
+      "short": "PERSIKABO",
+      "c1": "#14532d",
+      "c2": "#ffffff",
+      "pat": "hoop",
+      "note": "termasuk PS TNI, PS TIRA, Tira-Persikabo & Persikabo 1973"
+    }
+  },
+  "NATIONS": {
+    "IDN": {
+      "name": "Indonesia",
+      "flag": "🇮🇩"
+    },
+    "BRA": {
+      "name": "Brasil",
+      "flag": "🇧🇷"
+    },
+    "ARG": {
+      "name": "Argentina",
+      "flag": "🇦🇷"
+    },
+    "URY": {
+      "name": "Uruguay",
+      "flag": "🇺🇾"
+    },
+    "CHL": {
+      "name": "Chile",
+      "flag": "🇨🇱"
+    },
+    "PAR": {
+      "name": "Paraguay",
+      "flag": "🇵🇾"
+    },
+    "MEX": {
+      "name": "Meksiko",
+      "flag": "🇲🇽"
+    },
+    "NED": {
+      "name": "Belanda",
+      "flag": "🇳🇱"
+    },
+    "ESP": {
+      "name": "Spanyol",
+      "flag": "🇪🇸"
+    },
+    "MNE": {
+      "name": "Montenegro",
+      "flag": "🇲🇪"
+    },
+    "CRO": {
+      "name": "Kroasia",
+      "flag": "🇭🇷"
+    },
+    "POR": {
+      "name": "Portugal",
+      "flag": "🇵🇹"
+    },
+    "SVK": {
+      "name": "Slovakia",
+      "flag": "🇸🇰"
+    },
+    "ENG": {
+      "name": "Inggris",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+    },
+    "SRB": {
+      "name": "Serbia",
+      "flag": "🇷🇸"
+    },
+    "ITA": {
+      "name": "Italia",
+      "flag": "🇮🇹"
+    },
+    "BEL": {
+      "name": "Belgia",
+      "flag": "🇧🇪"
+    },
+    "SWE": {
+      "name": "Swedia",
+      "flag": "🇸🇪"
+    },
+    "BUL": {
+      "name": "Bulgaria",
+      "flag": "🇧🇬"
+    },
+    "CZE": {
+      "name": "Ceko",
+      "flag": "🇨🇿"
+    },
+    "GER": {
+      "name": "Jerman",
+      "flag": "🇩🇪"
+    },
+    "CMR": {
+      "name": "Kamerun",
+      "flag": "🇨🇲"
+    },
+    "NGA": {
+      "name": "Nigeria",
+      "flag": "🇳🇬"
+    },
+    "MLI": {
+      "name": "Mali",
+      "flag": "🇲🇱"
+    },
+    "GHA": {
+      "name": "Ghana",
+      "flag": "🇬🇭"
+    },
+    "CIV": {
+      "name": "Pantai Gading",
+      "flag": "🇨🇮"
+    },
+    "LBR": {
+      "name": "Liberia",
+      "flag": "🇱🇷"
+    },
+    "CPV": {
+      "name": "Tanjung Verde",
+      "flag": "🇨🇻"
+    },
+    "COM": {
+      "name": "Komoro",
+      "flag": "🇰🇲"
+    },
+    "TCD": {
+      "name": "Chad",
+      "flag": "🇹🇩"
+    },
+    "TUN": {
+      "name": "Tunisia",
+      "flag": "🇹🇳"
+    },
+    "SGP": {
+      "name": "Singapura",
+      "flag": "🇸🇬"
+    },
+    "JPN": {
+      "name": "Jepang",
+      "flag": "🇯🇵"
+    },
+    "KOR": {
+      "name": "Korea Selatan",
+      "flag": "🇰🇷"
+    },
+    "MAS": {
+      "name": "Malaysia",
+      "flag": "🇲🇾"
+    },
+    "THA": {
+      "name": "Thailand",
+      "flag": "🇹🇭"
+    },
+    "PHI": {
+      "name": "Filipina",
+      "flag": "🇵🇭"
+    },
+    "NEP": {
+      "name": "Nepal",
+      "flag": "🇳🇵"
+    },
+    "IRQ": {
+      "name": "Irak",
+      "flag": "🇮🇶"
+    },
+    "NZL": {
+      "name": "Selandia Baru",
+      "flag": "🇳🇿"
+    },
+    "SKN": {
+      "name": "Saint Kitts & Nevis",
+      "flag": "🇰🇳"
+    }
+  },
+  "REGIONS": {
+    "LATAM": {
+      "name": "Amerika Latin",
+      "short": "AMERIKA LATIN",
+      "icon": "🌎",
+      "codes": [
+        "BRA",
+        "ARG",
+        "URY",
+        "CHL",
+        "PAR",
+        "MEX"
+      ]
+    },
+    "AFRIKA": {
+      "name": "Afrika",
+      "short": "AFRIKA",
+      "icon": "🌍",
+      "codes": [
+        "CMR",
+        "NGA",
+        "MLI",
+        "GHA",
+        "CIV",
+        "LBR",
+        "CPV",
+        "COM",
+        "TCD",
+        "TUN"
+      ]
+    },
+    "EROPA": {
+      "name": "Eropa",
+      "short": "EROPA",
+      "icon": "🏰",
+      "codes": [
+        "NED",
+        "ESP",
+        "MNE",
+        "CRO",
+        "POR",
+        "SVK",
+        "ENG",
+        "SRB",
+        "ITA",
+        "BEL",
+        "SWE",
+        "BUL",
+        "CZE",
+        "GER"
+      ]
+    },
+    "ASIA": {
+      "name": "Asia (luar Indonesia)",
+      "short": "ASIA",
+      "icon": "🌏",
+      "codes": [
+        "SGP",
+        "JPN",
+        "KOR",
+        "MAS",
+        "THA",
+        "PHI",
+        "NEP",
+        "IRQ"
+      ]
+    }
+  },
+  "players": [
+    [
+      "Boaz Solossa",
+      "IDN",
+      "FW",
+      "persipura borneo pss",
+      "T J S P E1 E2 E3",
+      "boci bochi",
+      "B. SOLOSSA"
+    ],
+    [
+      "Ian Louis Kabes",
+      "IDN",
+      "MF",
+      "persipura",
+      "T J P E1 E2 E3",
+      "ian kabes",
+      "I. KABES"
+    ],
+    [
+      "Ricardo Salampessy",
+      "IDN",
+      "DF",
+      "persipura persebaya",
+      "T J E1 E2 E3",
+      "",
+      "R. SALAMPESSY"
+    ],
+    [
+      "Titus Bonai",
+      "IDN",
+      "FW",
+      "persipura semenpadang sriwijaya psm borneo",
+      "T J P E2 E3",
+      "tibo",
+      "T. BONAI"
+    ],
+    [
+      "Imanuel Wanggai",
+      "IDN",
+      "MF",
+      "persipura borneo",
+      "T J P E1 E2 E3",
+      "manu wanggai",
+      "I. WANGGAI"
+    ],
+    [
+      "Ortizan Solossa",
+      "IDN",
+      "DF",
+      "psm persija persipura",
+      "T J P E1 E2",
+      "orti",
+      "O. SOLOSSA"
+    ],
+    [
+      "Eduard Ivakdalam",
+      "IDN",
+      "MF",
+      "persipura",
+      "T J P E1 E2",
+      "edu",
+      "E. IVAKDALAM"
+    ],
+    [
+      "Gerald Pangkali",
+      "IDN",
+      "MF",
+      "persipura",
+      "J P E1 E2",
+      "",
+      "G. PANGKALI"
+    ],
+    [
+      "Lukas Mandowen",
+      "IDN",
+      "FW",
+      "persipura",
+      "J P E2",
+      "",
+      "L. MANDOWEN"
+    ],
+    [
+      "Ruben Sanadi",
+      "IDN",
+      "DF",
+      "pelitajaya persipura persebaya bhayangkara",
+      "T J P E2 E3",
+      "",
+      "R. SANADI"
+    ],
+    [
+      "Christian Worabay",
+      "IDN",
+      "DF",
+      "persipura",
+      "J P E1 E2",
+      "",
+      "C. WORABAY"
+    ],
+    [
+      "Jack Komboy",
+      "IDN",
+      "DF",
+      "persipura psm",
+      "T J P E1 E2",
+      "",
+      "J. KOMBOY"
+    ],
+    [
+      "Elie Aiboy",
+      "IDN",
+      "MF",
+      "persipura semenpadang persija arema psms",
+      "T A P E1 E2",
+      "eli aiboy",
+      "E. AIBOY"
+    ],
+    [
+      "Patrich Wanggai",
+      "IDN",
+      "FW",
+      "persipura sriwijaya borneo persib persebaya psm",
+      "T P E2 E3",
+      "patrich",
+      "P. WANGGAI"
+    ],
+    [
+      "Oktovianus Maniani",
+      "IDN",
+      "MF",
+      "psms sriwijaya barito borneo arema",
+      "T P E2 E3",
+      "okto maniani",
+      "O. MANIANI"
+    ],
+    [
+      "Yohanes Pahabol",
+      "IDN",
+      "FW",
+      "persipura persebaya persik",
+      "T J P E2 E3",
+      "ferinando pahabol feri pahabol",
+      "Y. PAHABOL"
+    ],
+    [
+      "Nelson Alom",
+      "IDN",
+      "MF",
+      "persipura persebaya madura",
+      "J P E2 E3",
+      "",
+      "N. ALOM"
+    ],
+    [
+      "Todd Rivaldo Ferre",
+      "IDN",
+      "MF",
+      "persipura pss",
+      "A P E3",
+      "todd ferre",
+      "T. FERRE"
+    ],
+    [
+      "Ramai Rumakiek",
+      "IDN",
+      "FW",
+      "persipura",
+      "T P E3",
+      "",
+      "R. RUMAKIEK"
+    ],
+    [
+      "Marinus Wanewar",
+      "IDN",
+      "FW",
+      "persipura bhayangkara persis",
+      "P E3",
+      "",
+      "M. WANEWAR"
+    ],
+    [
+      "Erol Iba",
+      "IDN",
+      "DF",
+      "semenpadang arema persik pelitajaya persebaya sriwijaya",
+      "T P E1 E2",
+      "",
+      "E. IBA"
+    ],
+    [
+      "Alexander Pulalo",
+      "IDN",
+      "DF",
+      "semenpadang pelitajaya psm psis persija persib arema",
+      "T P E1 E2",
+      "alex pulalo",
+      "A. PULALO"
+    ],
+    [
+      "Vendry Mofu",
+      "IDN",
+      "MF",
+      "semenpadang sriwijaya bhayangkara",
+      "T P E2 E3",
+      "",
+      "V. MOFU"
+    ],
+    [
+      "Victor Igbonefo",
+      "NGA",
+      "DF",
+      "persipura pelitajaya arema persib",
+      "N T J E1 E2 E3",
+      "igbonefo",
+      "V. IGBONEFO"
+    ],
+    [
+      "Bio Paulin",
+      "CMR",
+      "DF",
+      "persipura sriwijaya",
+      "N J E1 E2 E3",
+      "bio paulin pierre",
+      "B. PAULIN"
+    ],
+    [
+      "Alberto Gonçalves",
+      "BRA",
+      "FW",
+      "persipura arema sriwijaya madura",
+      "N T S J E2 E3",
+      "beto goncalves",
+      "BETO"
+    ],
+    [
+      "Zah Rahan Krangar",
+      "LBR",
+      "MF",
+      "sriwijaya persipura madura",
+      "J E1 E2 E3",
+      "zah rahan",
+      "ZAH RAHAN"
+    ],
+    [
+      "Yoo Jae-hoon",
+      "KOR",
+      "GK",
+      "persipura bali mitra barito",
+      "J E2 E3",
+      "yoo jaehoon",
+      "Y. JAE-HOON"
+    ],
+    [
+      "Boakay Eddie Foday",
+      "LBR",
+      "FW",
+      "sriwijaya persipura",
+      "E2",
+      "boakay foday",
+      "B. FODAY"
+    ],
+    [
+      "Bambang Pamungkas",
+      "IDN",
+      "FW",
+      "persija pelitajaya",
+      "T J S A E1 E2 E3",
+      "bepe bp20",
+      "B. PAMUNGKAS"
+    ],
+    [
+      "Ismed Sofyan",
+      "IDN",
+      "DF",
+      "persija",
+      "T J E1 E2 E3",
+      "bang haji",
+      "I. SOFYAN"
+    ],
+    [
+      "Andritany Ardhiyasa",
+      "IDN",
+      "GK",
+      "sriwijaya persija",
+      "T J E2 E3",
+      "bagol",
+      "A. ARDHIYASA"
+    ],
+    [
+      "Riko Simanjuntak",
+      "IDN",
+      "MF",
+      "semenpadang persija pss",
+      "T J E2 E3",
+      "",
+      "R. SIMANJUNTAK"
+    ],
+    [
+      "Maman Abdurrahman",
+      "IDN",
+      "DF",
+      "psis persib sriwijaya persita persija",
+      "T J E1 E2 E3",
+      "",
+      "M. ABDURRAHMAN"
+    ],
+    [
+      "Tony Sucipto",
+      "IDN",
+      "DF",
+      "sriwijaya persija persib",
+      "T J E1 E2 E3",
+      "toncip",
+      "T. SUCIPTO"
+    ],
+    [
+      "Rezaldi Hehanussa",
+      "IDN",
+      "DF",
+      "persija persib",
+      "T J E3",
+      "bule",
+      "R. HEHANUSSA"
+    ],
+    [
+      "Novri Setiawan",
+      "IDN",
+      "MF",
+      "sriwijaya persebaya persija bali",
+      "J E2 E3",
+      "",
+      "N. SETIAWAN"
+    ],
+    [
+      "Ramdani Lestaluhu",
+      "IDN",
+      "MF",
+      "persija sriwijaya pss bali",
+      "T J E1 E2 E3",
+      "",
+      "R. LESTALUHU"
+    ],
+    [
+      "Sandi Sute",
+      "IDN",
+      "MF",
+      "bali borneo persija arema",
+      "J E2 E3",
+      "",
+      "S. SUTE"
+    ],
+    [
+      "Widodo Cahyono Putro",
+      "IDN",
+      "FW",
+      "petrokimia persija",
+      "T J E1",
+      "widodo c putro",
+      "W.C. PUTRO"
+    ],
+    [
+      "Imran Nahumarury",
+      "IDN",
+      "MF",
+      "persita persija persib",
+      "T J E1",
+      "",
+      "I. NAHUMARURY"
+    ],
+    [
+      "Nur'alim",
+      "IDN",
+      "DF",
+      "bandungraya persija persib",
+      "T J E1",
+      "nuralim jabrik",
+      "NUR'ALIM"
+    ],
+    [
+      "Rochy Putiray",
+      "IDN",
+      "FW",
+      "persija psm",
+      "T A E1",
+      "rochy",
+      "R. PUTIRAY"
+    ],
+    [
+      "Ilham Jaya Kesuma",
+      "IDN",
+      "FW",
+      "persita persija mitra sriwijaya",
+      "T S E1 E2",
+      "ijk",
+      "I.J. KESUMA"
+    ],
+    [
+      "Gendut Doni Christiawan",
+      "IDN",
+      "FW",
+      "psis persija persebaya arema persib pelitajaya",
+      "T E1 E2",
+      "gendut doni",
+      "GENDUT DONI"
+    ],
+    [
+      "Aliyudin",
+      "IDN",
+      "FW",
+      "persija persib sriwijaya",
+      "T E1 E2",
+      "",
+      "ALIYUDIN"
+    ],
+    [
+      "Rizky Ridho",
+      "IDN",
+      "DF",
+      "persebaya persija",
+      "T E3",
+      "",
+      "R. RIDHO"
+    ],
+    [
+      "Witan Sulaeman",
+      "IDN",
+      "FW",
+      "persija bhayangkara",
+      "T A E3",
+      "",
+      "W. SULAEMAN"
+    ],
+    [
+      "Muhammad Ferarri",
+      "IDN",
+      "DF",
+      "persija",
+      "T E3",
+      "ferarri",
+      "M. FERARRI"
+    ],
+    [
+      "Dony Tri Pamungkas",
+      "IDN",
+      "DF",
+      "persija",
+      "T E3",
+      "dony tri",
+      "D. PAMUNGKAS"
+    ],
+    [
+      "Cahya Supriadi",
+      "IDN",
+      "GK",
+      "persija",
+      "T E3",
+      "",
+      "C. SUPRIADI"
+    ],
+    [
+      "Hanif Sjahbandi",
+      "IDN",
+      "MF",
+      "persiba arema persija",
+      "T E3",
+      "",
+      "H. SJAHBANDI"
+    ],
+    [
+      "Syahrian Abimanyu",
+      "IDN",
+      "MF",
+      "sriwijaya madura persija",
+      "T A E3",
+      "abi",
+      "S. ABIMANYU"
+    ],
+    [
+      "Gunawan Dwi Cahyo",
+      "IDN",
+      "DF",
+      "psis sriwijaya arema mitra persija bali persik",
+      "T J E2 E3",
+      "",
+      "G. CAHYO"
+    ],
+    [
+      "Jordi Amat",
+      "ESP",
+      "DF",
+      "persija",
+      "N T E3",
+      "",
+      "J. AMAT"
+    ],
+    [
+      "Shayne Pattynama",
+      "NED",
+      "DF",
+      "persija",
+      "N T E3",
+      "",
+      "S. PATTYNAMA"
+    ],
+    [
+      "Greg Nwokolo",
+      "NGA",
+      "FW",
+      "psis psms persis persija pelitajaya arema persebaya madura",
+      "N T E1 E2 E3",
+      "greg",
+      "G. NWOKOLO"
+    ],
+    [
+      "Marko Šimić",
+      "CRO",
+      "FW",
+      "persija",
+      "J S E3",
+      "simic super simic",
+      "M. ŠIMIĆ"
+    ],
+    [
+      "Rohit Chand",
+      "NEP",
+      "MF",
+      "persija persik",
+      "J E2 E3",
+      "",
+      "R. CHAND"
+    ],
+    [
+      "Jaimerson Xavier",
+      "BRA",
+      "DF",
+      "persija madura persis bali",
+      "J E3",
+      "jaimerson da silva",
+      "J. XAVIER"
+    ],
+    [
+      "Luciano Leandro",
+      "BRA",
+      "MF",
+      "psm persija",
+      "J E1",
+      "",
+      "L. LEANDRO"
+    ],
+    [
+      "Gustavo Almeida",
+      "BRA",
+      "FW",
+      "arema persija",
+      "E3",
+      "",
+      "G. ALMEIDA"
+    ],
+    [
+      "Ryo Matsumura",
+      "JPN",
+      "FW",
+      "persis persija",
+      "E3",
+      "",
+      "R. MATSUMURA"
+    ],
+    [
+      "Otavio Dutra",
+      "BRA",
+      "DF",
+      "persebaya persipura bhayangkara persija madura",
+      "N T J E2 E3",
+      "dutra",
+      "O. DUTRA"
+    ],
+    [
+      "Renan Silva",
+      "BRA",
+      "MF",
+      "persija borneo bhayangkara madura persik",
+      "J E3",
+      "",
+      "R. SILVA"
+    ],
+    [
+      "Ondřej Kúdela",
+      "CZE",
+      "DF",
+      "persija",
+      "E3",
+      "kudela",
+      "O. KÚDELA"
+    ],
+    [
+      "Michael Krmenčík",
+      "CZE",
+      "FW",
+      "persija",
+      "E3",
+      "krmencik",
+      "M. KRMENČÍK"
+    ],
+    [
+      "Hanno Behrens",
+      "GER",
+      "MF",
+      "persija",
+      "E3",
+      "",
+      "H. BEHRENS"
+    ],
+    [
+      "Alexander Jeremejeff",
+      "SWE",
+      "FW",
+      "persija",
+      "E3",
+      "jeremejeff",
+      "A. JEREMEJEFF"
+    ],
+    [
+      "Emmanuel Kenmogne",
+      "CMR",
+      "FW",
+      "persija persebaya persela",
+      "S E2",
+      "pacho kenmogne",
+      "E. KENMOGNE"
+    ],
+    [
+      "Robby Darwis",
+      "IDN",
+      "DF",
+      "persib",
+      "T J E1",
+      "",
+      "R. DARWIS"
+    ],
+    [
+      "Yusuf Bachtiar",
+      "IDN",
+      "MF",
+      "persib",
+      "T J E1",
+      "",
+      "Y. BACHTIAR"
+    ],
+    [
+      "Sutiono Lamso",
+      "IDN",
+      "FW",
+      "persib",
+      "J E1",
+      "",
+      "S. LAMSO"
+    ],
+    [
+      "Nandang Kurnaedi",
+      "IDN",
+      "DF",
+      "persib",
+      "J E1",
+      "",
+      "N. KURNAEDI"
+    ],
+    [
+      "Zaenal Arief",
+      "IDN",
+      "FW",
+      "persita persib",
+      "T E1 E2",
+      "",
+      "Z. ARIEF"
+    ],
+    [
+      "Eka Ramdani",
+      "IDN",
+      "MF",
+      "persib persija pelitajaya sriwijaya semenpadang persela",
+      "T E1 E2 E3",
+      "",
+      "E. RAMDANI"
+    ],
+    [
+      "Nova Arianto",
+      "IDN",
+      "DF",
+      "psis persebaya persib sriwijaya pelitajaya",
+      "T E1 E2",
+      "suster ngesot",
+      "N. ARIANTO"
+    ],
+    [
+      "Firman Utina",
+      "IDN",
+      "MF",
+      "persita arema pelitajaya persija sriwijaya persib bhayangkara",
+      "T J E1 E2 E3",
+      "",
+      "F. UTINA"
+    ],
+    [
+      "Atep",
+      "IDN",
+      "MF",
+      "persija persib",
+      "T J E1 E2 E3",
+      "atep rizal lord atep",
+      "ATEP"
+    ],
+    [
+      "Muhammad Ridwan",
+      "IDN",
+      "MF",
+      "psis pelitajaya sriwijaya persib",
+      "T J E1 E2",
+      "m ridwan",
+      "M. RIDWAN"
+    ],
+    [
+      "Supardi Nasir",
+      "IDN",
+      "DF",
+      "psms pelitajaya sriwijaya persib",
+      "T J E1 E2 E3",
+      "",
+      "S. NASIR"
+    ],
+    [
+      "Achmad Jufriyanto",
+      "IDN",
+      "DF",
+      "arema pelitajaya sriwijaya persib bhayangkara",
+      "T J A E2 E3",
+      "jupe",
+      "A. JUFRIYANTO"
+    ],
+    [
+      "I Made Wirawan",
+      "IDN",
+      "GK",
+      "persiba persib",
+      "T J E1 E2 E3",
+      "",
+      "I.M. WIRAWAN"
+    ],
+    [
+      "Hariono",
+      "IDN",
+      "MF",
+      "persib bali",
+      "T J E2 E3",
+      "mas har",
+      "HARIONO"
+    ],
+    [
+      "Ferdinand Sinaga",
+      "IDN",
+      "FW",
+      "pelitajaya semenpadang persib sriwijaya psm persis",
+      "T J A E2 E3",
+      "",
+      "F. SINAGA"
+    ],
+    [
+      "Airlangga Sucipto",
+      "IDN",
+      "FW",
+      "persib semenpadang mitra sriwijaya",
+      "J E1 E2 E3",
+      "ronggo",
+      "A. SUCIPTO"
+    ],
+    [
+      "Tantan",
+      "IDN",
+      "FW",
+      "sriwijaya persib",
+      "J E2 E3",
+      "",
+      "TANTAN"
+    ],
+    [
+      "Febri Hariyadi",
+      "IDN",
+      "FW",
+      "persib",
+      "T J E3",
+      "bow",
+      "F. HARIYADI"
+    ],
+    [
+      "Beckham Putra",
+      "IDN",
+      "MF",
+      "persib",
+      "T J E3",
+      "beckham putra nugraha",
+      "B. PUTRA"
+    ],
+    [
+      "Teja Paku Alam",
+      "IDN",
+      "GK",
+      "sriwijaya semenpadang persib",
+      "J E2 E3",
+      "",
+      "T. ALAM"
+    ],
+    [
+      "Dedi Kusnandar",
+      "IDN",
+      "MF",
+      "pelitajaya arema persebaya persib",
+      "T J A E2 E3",
+      "dado",
+      "D. KUSNANDAR"
+    ],
+    [
+      "Rachmat Irianto",
+      "IDN",
+      "MF",
+      "persebaya persib",
+      "T J E3",
+      "rian",
+      "R. IRIANTO"
+    ],
+    [
+      "Edo Febriansah",
+      "IDN",
+      "DF",
+      "persita persib",
+      "T J E3",
+      "",
+      "E. FEBRIANSAH"
+    ],
+    [
+      "Kakang Rudianto",
+      "IDN",
+      "DF",
+      "persib",
+      "J E3",
+      "",
+      "K. RUDIANTO"
+    ],
+    [
+      "Dimas Drajad",
+      "IDN",
+      "FW",
+      "persikabo persib",
+      "T J E3",
+      "",
+      "D. DRAJAD"
+    ],
+    [
+      "Frets Butuan",
+      "IDN",
+      "FW",
+      "psms persib malut",
+      "J E3",
+      "",
+      "F. BUTUAN"
+    ],
+    [
+      "Adam Alis",
+      "IDN",
+      "MF",
+      "persija barito arema sriwijaya bhayangkara borneo persib",
+      "T J A E2 E3",
+      "",
+      "A. ALIS"
+    ],
+    [
+      "M. Natshir",
+      "IDN",
+      "GK",
+      "arema persib dewa",
+      "J E2 E3",
+      "deden natshir",
+      "M. NATSHIR"
+    ],
+    [
+      "Shahar Ginanjar",
+      "IDN",
+      "GK",
+      "pelitajaya persib mitra barito psm persija dewa",
+      "J E2 E3",
+      "",
+      "S. GINANJAR"
+    ],
+    [
+      "Ricky Kambuaya",
+      "IDN",
+      "MF",
+      "pss persebaya persib dewa",
+      "T P E3",
+      "",
+      "R. KAMBUAYA"
+    ],
+    [
+      "Marc Klok",
+      "NED",
+      "MF",
+      "psm persija persib",
+      "N T J E3",
+      "",
+      "M. KLOK"
+    ],
+    [
+      "Ezra Walian",
+      "NED",
+      "FW",
+      "psm persib persik",
+      "N T J E3",
+      "",
+      "E. WALIAN"
+    ],
+    [
+      "Sergio van Dijk",
+      "NED",
+      "FW",
+      "persib",
+      "N T E2 E3",
+      "svd",
+      "S. DIJK"
+    ],
+    [
+      "Raphael Maitimo",
+      "NED",
+      "MF",
+      "mitra sriwijaya persija arema persib madura persebaya psm persita",
+      "N T E2 E3",
+      "maitimo",
+      "R. MAITIMO"
+    ],
+    [
+      "Kim Jeffrey Kurniawan",
+      "GER",
+      "MF",
+      "pelitajaya persib pss",
+      "N E2 E3",
+      "kim kurniawan",
+      "K. KURNIAWAN"
+    ],
+    [
+      "Esteban Vizcarra",
+      "ARG",
+      "MF",
+      "pelitajaya semenpadang arema sriwijaya persib madura pss",
+      "N T E2 E3",
+      "vizcarra",
+      "E. VIZCARRA"
+    ],
+    [
+      "Fabiano Beltrame",
+      "BRA",
+      "DF",
+      "persela persija arema madura persib persis",
+      "N E1 E2 E3",
+      "fabiano",
+      "F. BELTRAME"
+    ],
+    [
+      "Thom Haye",
+      "NED",
+      "MF",
+      "persib",
+      "N T J E3",
+      "profesor",
+      "T. HAYE"
+    ],
+    [
+      "Eliano Reijnders",
+      "NED",
+      "DF",
+      "persib",
+      "N T J E3",
+      "",
+      "E. REIJNDERS"
+    ],
+    [
+      "Sandy Walsh",
+      "BEL",
+      "DF",
+      "persib",
+      "N T E3",
+      "pak kumis",
+      "S. WALSH"
+    ],
+    [
+      "Ragnar Oratmangoen",
+      "NED",
+      "FW",
+      "persib",
+      "N T E3",
+      "wak haji oratmangoen",
+      "R. ORATMANGOEN"
+    ],
+    [
+      "Balša Sekulić",
+      "MNE",
+      "FW",
+      "persib",
+      "E3",
+      "balsa sekulic sekulic",
+      "B. SEKULIĆ"
+    ],
+    [
+      "Uilliam Barros",
+      "BRA",
+      "FW",
+      "persib",
+      "E3",
+      "",
+      "U. BARROS"
+    ],
+    [
+      "Makan Konaté",
+      "MLI",
+      "MF",
+      "barito persib sriwijaya arema persebaya persija",
+      "J E2 E3",
+      "konate",
+      "M. KONATÉ"
+    ],
+    [
+      "Vladimir Vujović",
+      "MNE",
+      "DF",
+      "persib bhayangkara",
+      "J E2 E3",
+      "vujovic vlado",
+      "V. VUJOVIĆ"
+    ],
+    [
+      "David da Silva",
+      "BRA",
+      "FW",
+      "persebaya persib malut",
+      "J S E3",
+      "dds",
+      "D. DA SILVA"
+    ],
+    [
+      "Ciro Alves",
+      "BRA",
+      "FW",
+      "persikabo persib malut",
+      "J E3",
+      "",
+      "C. ALVES"
+    ],
+    [
+      "Nick Kuipers",
+      "NED",
+      "DF",
+      "persib dewa",
+      "J E3",
+      "",
+      "N. KUIPERS"
+    ],
+    [
+      "Tyronne del Pino",
+      "ESP",
+      "MF",
+      "persib malut",
+      "J E3",
+      "tyronne",
+      "T. PINO"
+    ],
+    [
+      "Kevin Ray Mendoza",
+      "PHI",
+      "GK",
+      "persib",
+      "J E3",
+      "mendoza",
+      "K. MENDOZA"
+    ],
+    [
+      "Alberto Rodríguez",
+      "ESP",
+      "DF",
+      "persib",
+      "J E3",
+      "alberto rodriguez",
+      "A. RODRÍGUEZ"
+    ],
+    [
+      "Stefano Beltrame",
+      "ITA",
+      "MF",
+      "persib",
+      "J E3",
+      "",
+      "S. BELTRAME"
+    ],
+    [
+      "Gustavo França",
+      "BRA",
+      "DF",
+      "persib",
+      "J E3",
+      "gustavo franca",
+      "G. FRANÇA"
+    ],
+    [
+      "Ezechiel N'Douassel",
+      "TCD",
+      "FW",
+      "persib bhayangkara",
+      "E3",
+      "king eze ndouassel",
+      "E. N'DOUASSEL"
+    ],
+    [
+      "Suchao Nuchnum",
+      "THA",
+      "MF",
+      "persib",
+      "E2",
+      "",
+      "S. NUCHNUM"
+    ],
+    [
+      "Oh In-kyun",
+      "KOR",
+      "MF",
+      "psms persela mitra persib persipura arema",
+      "E2 E3",
+      "in kyun",
+      "O. IN-KYUN"
+    ],
+    [
+      "Michael Essien",
+      "GHA",
+      "MF",
+      "persib",
+      "M E3",
+      "essien",
+      "M. ESSIEN"
+    ],
+    [
+      "Carlton Cole",
+      "ENG",
+      "FW",
+      "persib",
+      "M E3",
+      "",
+      "C. COLE"
+    ],
+    [
+      "Kurnia Meiga",
+      "IDN",
+      "GK",
+      "arema",
+      "T J E2 E3",
+      "entong",
+      "K. MEIGA"
+    ],
+    [
+      "Ahmad Bustomi",
+      "IDN",
+      "MF",
+      "arema mitra madura persela persija",
+      "T J E2 E3",
+      "cimot",
+      "A. BUSTOMI"
+    ],
+    [
+      "Benny Wahyudi",
+      "IDN",
+      "DF",
+      "arema madura psm",
+      "T J E2 E3",
+      "",
+      "B. WAHYUDI"
+    ],
+    [
+      "Zulkifli Syukur",
+      "IDN",
+      "DF",
+      "arema persib mitra borneo psm sriwijaya",
+      "T J E2 E3",
+      "",
+      "Z. SYUKUR"
+    ],
+    [
+      "Dendi Santoso",
+      "IDN",
+      "MF",
+      "arema",
+      "J E2 E3",
+      "",
+      "D. SANTOSO"
+    ],
+    [
+      "Johan Alfarizi",
+      "IDN",
+      "DF",
+      "arema persija",
+      "T J E2 E3",
+      "john alfarizi",
+      "J. ALFARIZI"
+    ],
+    [
+      "Hendro Siswanto",
+      "IDN",
+      "MF",
+      "persela arema borneo",
+      "T E2 E3",
+      "",
+      "H. SISWANTO"
+    ],
+    [
+      "Arif Suyono",
+      "IDN",
+      "MF",
+      "arema sriwijaya mitra",
+      "T J E1 E2 E3",
+      "keceng",
+      "A. SUYONO"
+    ],
+    [
+      "Purwaka Yudhi",
+      "IDN",
+      "DF",
+      "arema persib",
+      "J E1 E2 E3",
+      "",
+      "P. YUDHI"
+    ],
+    [
+      "Dedik Setiawan",
+      "IDN",
+      "FW",
+      "arema",
+      "T E3",
+      "",
+      "D. SETIAWAN"
+    ],
+    [
+      "Arkhan Fikri",
+      "IDN",
+      "MF",
+      "arema",
+      "T E3",
+      "",
+      "A. FIKRI"
+    ],
+    [
+      "Muhammad Rafli",
+      "IDN",
+      "FW",
+      "arema",
+      "T E3",
+      "",
+      "M. RAFLI"
+    ],
+    [
+      "Bagas Adi Nugroho",
+      "IDN",
+      "DF",
+      "arema bhayangkara bali",
+      "T E3",
+      "bagas adi",
+      "B. NUGROHO"
+    ],
+    [
+      "Evan Dimas",
+      "IDN",
+      "MF",
+      "persebaya bhayangkara barito persija arema psis persik",
+      "T J A E2 E3",
+      "evan dimas darmono",
+      "E. DIMAS"
+    ],
+    [
+      "Aji Santoso",
+      "IDN",
+      "DF",
+      "arema persebaya psm",
+      "T J E1",
+      "",
+      "A. SANTOSO"
+    ],
+    [
+      "Cristian Gonzales",
+      "URY",
+      "FW",
+      "psm persik persib arema madura pss",
+      "N T S J E1 E2 E3",
+      "el loco gonzales",
+      "C. GONZALES"
+    ],
+    [
+      "Noh Alam Shah",
+      "SGP",
+      "FW",
+      "arema persib pss",
+      "J E2",
+      "along",
+      "N. SHAH"
+    ],
+    [
+      "Muhammad Ridhuan",
+      "SGP",
+      "MF",
+      "arema",
+      "J E2",
+      "m ridhuan",
+      "M. RIDHUAN"
+    ],
+    [
+      "Pierre Njanka",
+      "CMR",
+      "DF",
+      "persija arema mitra",
+      "J E2",
+      "",
+      "P. NJANKA"
+    ],
+    [
+      "Roman Chmelo",
+      "SVK",
+      "MF",
+      "arema psm",
+      "J E2",
+      "",
+      "R. CHMELO"
+    ],
+    [
+      "Gustavo López",
+      "ARG",
+      "MF",
+      "persela arema",
+      "E2",
+      "gustavo lopez",
+      "G. LÓPEZ"
+    ],
+    [
+      "Adilson Maringá",
+      "BRA",
+      "GK",
+      "arema bali",
+      "E3",
+      "maringa",
+      "A. MARINGÁ"
+    ],
+    [
+      "Dalberto",
+      "BRA",
+      "FW",
+      "madura arema",
+      "E3",
+      "dalberto luan",
+      "DALBERTO"
+    ],
+    [
+      "Careca",
+      "BRA",
+      "FW",
+      "arema",
+      "E3",
+      "raianderson da costa morais",
+      "CARECA"
+    ],
+    [
+      "Bejo Sugiantoro",
+      "IDN",
+      "DF",
+      "persebaya mitra",
+      "T J E1 E2",
+      "",
+      "B. SUGIANTORO"
+    ],
+    [
+      "Uston Nawawi",
+      "IDN",
+      "MF",
+      "persebaya persija",
+      "T J E1 E2",
+      "",
+      "U. NAWAWI"
+    ],
+    [
+      "Anang Ma'ruf",
+      "IDN",
+      "DF",
+      "persebaya persija",
+      "T J E1 E2",
+      "anang maruf",
+      "A. MA'RUF"
+    ],
+    [
+      "Eri Irianto",
+      "IDN",
+      "MF",
+      "persebaya",
+      "T J E1",
+      "",
+      "E. IRIANTO"
+    ],
+    [
+      "Hendro Kartiko",
+      "IDN",
+      "GK",
+      "psm persebaya persija arema sriwijaya mitra",
+      "T J E1 E2",
+      "fabien barthez indonesia",
+      "H. KARTIKO"
+    ],
+    [
+      "Andik Vermansah",
+      "IDN",
+      "FW",
+      "persebaya madura bhayangkara",
+      "T A E2 E3",
+      "andik vermansyah",
+      "A. VERMANSAH"
+    ],
+    [
+      "Marselino Ferdinan",
+      "IDN",
+      "MF",
+      "persebaya persija",
+      "T A E3",
+      "lino marceng",
+      "M. FERDINAN"
+    ],
+    [
+      "Osvaldo Haay",
+      "IDN",
+      "FW",
+      "persipura persebaya persija bhayangkara",
+      "T P E3",
+      "",
+      "O. HAAY"
+    ],
+    [
+      "Irfan Jaya",
+      "IDN",
+      "FW",
+      "persebaya pss bali",
+      "T J E3",
+      "",
+      "I. JAYA"
+    ],
+    [
+      "Ernando Ari",
+      "IDN",
+      "GK",
+      "persebaya",
+      "T E3",
+      "ernando ari sutaryadi",
+      "E. ARI"
+    ],
+    [
+      "Hansamu Yama",
+      "IDN",
+      "DF",
+      "barito persebaya bhayangkara persija",
+      "T E2 E3",
+      "hansamu yama pranata",
+      "H. YAMA"
+    ],
+    [
+      "Malik Risaldi",
+      "IDN",
+      "FW",
+      "persela madura persebaya",
+      "T E3",
+      "",
+      "M. RISALDI"
+    ],
+    [
+      "Samsul Arif",
+      "IDN",
+      "FW",
+      "persela arema persib barito persita persebaya persis",
+      "T E2 E3",
+      "",
+      "S. ARIF"
+    ],
+    [
+      "Jacksen F. Tiago",
+      "BRA",
+      "FW",
+      "persebaya petrokimia",
+      "J S E1",
+      "jacksen tiago",
+      "J. TIAGO"
+    ],
+    [
+      "Carlos de Mello",
+      "BRA",
+      "MF",
+      "persebaya psm",
+      "J E1",
+      "",
+      "C. DE MELLO"
+    ],
+    [
+      "Danilo Fernando",
+      "BRA",
+      "MF",
+      "petrokimia persebaya persik borneo",
+      "J E1 E2",
+      "",
+      "D. FERNANDO"
+    ],
+    [
+      "Bruno Moreira",
+      "BRA",
+      "FW",
+      "persebaya",
+      "E3",
+      "",
+      "B. MOREIRA"
+    ],
+    [
+      "Taisei Marukawa",
+      "JPN",
+      "MF",
+      "persebaya psis dewa",
+      "E3",
+      "",
+      "T. MARUKAWA"
+    ],
+    [
+      "Sho Yamamoto",
+      "JPN",
+      "MF",
+      "persebaya persis",
+      "E3",
+      "",
+      "S. YAMAMOTO"
+    ],
+    [
+      "Francisco Rivera",
+      "MEX",
+      "MF",
+      "madura persebaya",
+      "E3",
+      "rivera",
+      "F. RIVERA"
+    ],
+    [
+      "Flávio Silva",
+      "POR",
+      "FW",
+      "persik persebaya",
+      "E3",
+      "flavio silva",
+      "F. SILVA"
+    ],
+    [
+      "Kurniawan Dwi Yulianto",
+      "IDN",
+      "FW",
+      "pelitajaya psm persebaya persija persela pss",
+      "T J A E1 E2",
+      "si kurus",
+      "KURNIAWAN"
+    ],
+    [
+      "Bima Sakti",
+      "IDN",
+      "MF",
+      "pelitajaya psm mitra",
+      "T J A E1 E2",
+      "",
+      "B. SAKTI"
+    ],
+    [
+      "Kurnia Sandy",
+      "IDN",
+      "GK",
+      "pelitajaya psm persik arema persebaya",
+      "T A E1 E2",
+      "",
+      "K. SANDY"
+    ],
+    [
+      "Yeyen Tumena",
+      "IDN",
+      "DF",
+      "psm persija persebaya",
+      "T E1",
+      "",
+      "Y. TUMENA"
+    ],
+    [
+      "Miro Baldo Bento",
+      "IDN",
+      "FW",
+      "psm",
+      "T J E1",
+      "",
+      "M. BENTO"
+    ],
+    [
+      "Ponaryo Astaman",
+      "IDN",
+      "MF",
+      "psm arema sriwijaya persija borneo",
+      "T J A E1 E2 E3",
+      "popon",
+      "P. ASTAMAN"
+    ],
+    [
+      "Syamsul Chaeruddin",
+      "IDN",
+      "MF",
+      "psm persija sriwijaya",
+      "T E1 E2",
+      "",
+      "S. CHAERUDDIN"
+    ],
+    [
+      "Hamka Hamzah",
+      "IDN",
+      "DF",
+      "psm persebaya persija persik persipura mitra borneo arema sriwijaya persita",
+      "T E1 E2 E3",
+      "bang hamka",
+      "H. HAMZAH"
+    ],
+    [
+      "Rasyid Bakri",
+      "IDN",
+      "MF",
+      "psm",
+      "T J E2 E3",
+      "",
+      "R. BAKRI"
+    ],
+    [
+      "Rizky Pellu",
+      "IDN",
+      "MF",
+      "pelitajaya mitra psm bali persita",
+      "T J E2 E3",
+      "",
+      "R. PELLU"
+    ],
+    [
+      "Muhammad Arfan",
+      "IDN",
+      "MF",
+      "psm",
+      "T J E3",
+      "m arfan",
+      "M. ARFAN"
+    ],
+    [
+      "Asnawi Mangkualam",
+      "IDN",
+      "DF",
+      "psm",
+      "T A E3",
+      "asnawi mangkualam bahar",
+      "A. MANGKUALAM"
+    ],
+    [
+      "Yakob Sayuri",
+      "IDN",
+      "FW",
+      "barito psm malut",
+      "T J P E3",
+      "",
+      "Y. SAYURI"
+    ],
+    [
+      "Yance Sayuri",
+      "IDN",
+      "DF",
+      "psm malut",
+      "T J P E3",
+      "",
+      "Y. SAYURI"
+    ],
+    [
+      "Reza Arya Pratama",
+      "IDN",
+      "GK",
+      "psm",
+      "T J E3",
+      "",
+      "R. PRATAMA"
+    ],
+    [
+      "Ramadhan Sananta",
+      "IDN",
+      "FW",
+      "persikabo psm persis persebaya",
+      "T J A E3",
+      "sananta",
+      "R. SANANTA"
+    ],
+    [
+      "Oscar Aravena",
+      "CHL",
+      "FW",
+      "psm",
+      "S E1",
+      "",
+      "O. ARAVENA"
+    ],
+    [
+      "Aldo Barreto",
+      "PAR",
+      "FW",
+      "psm persiba bhayangkara",
+      "S E1 E2",
+      "",
+      "A. BARRETO"
+    ],
+    [
+      "Abanda Herman",
+      "CMR",
+      "DF",
+      "psm persija persib barito",
+      "E1 E2",
+      "",
+      "A. HERMAN"
+    ],
+    [
+      "Wiljan Pluim",
+      "NED",
+      "MF",
+      "psm borneo",
+      "J E3",
+      "pluim",
+      "W. PLUIM"
+    ],
+    [
+      "Yuran Fernandes",
+      "CPV",
+      "DF",
+      "psm",
+      "J E3",
+      "",
+      "Y. FERNANDES"
+    ],
+    [
+      "Kenzo Nambu",
+      "JPN",
+      "FW",
+      "psm bali borneo",
+      "J E3",
+      "",
+      "K. NAMBU"
+    ],
+    [
+      "Everton Nascimento",
+      "BRA",
+      "FW",
+      "psm",
+      "J E3",
+      "",
+      "E. NASCIMENTO"
+    ],
+    [
+      "Charis Yulianto",
+      "IDN",
+      "DF",
+      "arema psm persija sriwijaya persib persela",
+      "T J E1 E2",
+      "",
+      "C. YULIANTO"
+    ],
+    [
+      "Ferry Rotinsulu",
+      "IDN",
+      "GK",
+      "sriwijaya persebaya",
+      "T J E1 E2",
+      "",
+      "F. ROTINSULU"
+    ],
+    [
+      "Isnan Ali",
+      "IDN",
+      "DF",
+      "sriwijaya persib mitra barito",
+      "T J E1 E2",
+      "",
+      "I. ALI"
+    ],
+    [
+      "M. Nasuha",
+      "IDN",
+      "DF",
+      "sriwijaya persija persib",
+      "T J E2",
+      "",
+      "M. NASUHA"
+    ],
+    [
+      "Mahyadi Panggabean",
+      "IDN",
+      "DF",
+      "psms persik sriwijaya",
+      "T J E1 E2",
+      "",
+      "M. PANGGABEAN"
+    ],
+    [
+      "Fachruddin Aryanto",
+      "IDN",
+      "DF",
+      "pss sriwijaya madura persija",
+      "T E2 E3",
+      "fachrudin",
+      "F. ARYANTO"
+    ],
+    [
+      "Yanto Basna",
+      "IDN",
+      "DF",
+      "mitra persib sriwijaya bhayangkara",
+      "T A E2 E3",
+      "",
+      "Y. BASNA"
+    ],
+    [
+      "Keith Kayamba Gumbs",
+      "SKN",
+      "FW",
+      "sriwijaya arema",
+      "J E1 E2",
+      "keith gumbs kayamba",
+      "K. GUMBS"
+    ],
+    [
+      "Anoure Obiora",
+      "NGA",
+      "MF",
+      "sriwijaya",
+      "J E1 E2",
+      "",
+      "A. OBIORA"
+    ],
+    [
+      "Thierry Gathuessi",
+      "CMR",
+      "DF",
+      "sriwijaya arema",
+      "J E2",
+      "",
+      "T. GATHUESSI"
+    ],
+    [
+      "Hilton Moreira",
+      "BRA",
+      "FW",
+      "persib sriwijaya persipura",
+      "J E2 E3",
+      "",
+      "H. MOREIRA"
+    ],
+    [
+      "Tijani Belaïd",
+      "TUN",
+      "MF",
+      "sriwijaya borneo",
+      "M E3",
+      "tijani belaid",
+      "T. BELAÏD"
+    ],
+    [
+      "Ilija Spasojević",
+      "MNE",
+      "FW",
+      "psm mitra pelitajaya persib bhayangkara bali",
+      "N T S J E2 E3",
+      "spaso spasojevic",
+      "I. SPASOJEVIĆ"
+    ],
+    [
+      "Stefano Lilipaly",
+      "NED",
+      "MF",
+      "persija bali borneo dewa",
+      "N T J E2 E3",
+      "fano",
+      "S. LILIPALY"
+    ],
+    [
+      "Jens Raven",
+      "NED",
+      "FW",
+      "bali",
+      "N E3",
+      "",
+      "J. RAVEN"
+    ],
+    [
+      "Irfan Bachdim",
+      "IDN",
+      "FW",
+      "bali pss persis persik",
+      "T J A E2 E3",
+      "",
+      "I. BACHDIM"
+    ],
+    [
+      "Nadeo Argawinata",
+      "IDN",
+      "GK",
+      "borneo bali persija",
+      "T J E3",
+      "",
+      "N. ARGAWINATA"
+    ],
+    [
+      "Ricky Fajrin",
+      "IDN",
+      "DF",
+      "bali",
+      "T J E3",
+      "",
+      "R. FAJRIN"
+    ],
+    [
+      "Fadil Sausu",
+      "IDN",
+      "MF",
+      "mitra bali",
+      "J E2 E3",
+      "",
+      "F. SAUSU"
+    ],
+    [
+      "Wawan Hendrawan",
+      "IDN",
+      "GK",
+      "persiba mitra borneo bali madura",
+      "J E2 E3",
+      "spiderwan",
+      "W. HENDRAWAN"
+    ],
+    [
+      "Leonard Tupamahu",
+      "IDN",
+      "DF",
+      "persija arema pelitajaya borneo bali pss",
+      "J E1 E2 E3",
+      "",
+      "L. TUPAMAHU"
+    ],
+    [
+      "Kadek Agung",
+      "IDN",
+      "MF",
+      "bali",
+      "T J E3",
+      "kadek agung widnyana putra",
+      "K. AGUNG"
+    ],
+    [
+      "Kadek Arel",
+      "IDN",
+      "DF",
+      "bali",
+      "T E3",
+      "",
+      "K. AREL"
+    ],
+    [
+      "Yabes Roni",
+      "IDN",
+      "FW",
+      "bali",
+      "T J E3",
+      "",
+      "Y. RONI"
+    ],
+    [
+      "I Gede Sukadana",
+      "IDN",
+      "MF",
+      "persela arema bali pss",
+      "E2 E3",
+      "gede sukadana",
+      "I. SUKADANA"
+    ],
+    [
+      "Paulo Sérgio",
+      "POR",
+      "MF",
+      "bhayangkara bali",
+      "J E3",
+      "paulo sergio",
+      "P. SÉRGIO"
+    ],
+    [
+      "Willian Pacheco",
+      "BRA",
+      "DF",
+      "persija bali",
+      "J E3",
+      "",
+      "W. PACHECO"
+    ],
+    [
+      "Melvin Platje",
+      "NED",
+      "FW",
+      "bali bhayangkara",
+      "J E3",
+      "",
+      "M. PLATJE"
+    ],
+    [
+      "Brwa Nouri",
+      "IRQ",
+      "MF",
+      "bali",
+      "J E3",
+      "",
+      "B. NOURI"
+    ],
+    [
+      "Privat Mbarga",
+      "CMR",
+      "FW",
+      "bali dewa",
+      "J E3",
+      "",
+      "P. MBARGA"
+    ],
+    [
+      "Eber Bessa",
+      "BRA",
+      "MF",
+      "bali persita",
+      "J E3",
+      "",
+      "E. BESSA"
+    ],
+    [
+      "Sylvano Comvalius",
+      "NED",
+      "FW",
+      "bali arema persipura",
+      "S E3",
+      "comvalius",
+      "S. COMVALIUS"
+    ],
+    [
+      "Teppei Yachida",
+      "JPN",
+      "MF",
+      "bali",
+      "E3",
+      "yachida",
+      "T. YACHIDA"
+    ],
+    [
+      "Indra Kahfi",
+      "IDN",
+      "DF",
+      "bhayangkara",
+      "J E3",
+      "",
+      "I. KAHFI"
+    ],
+    [
+      "Putu Gede Juni Antara",
+      "IDN",
+      "DF",
+      "bhayangkara persib",
+      "T J E3",
+      "putu gede",
+      "P. ANTARA"
+    ],
+    [
+      "Awan Setho Raharjo",
+      "IDN",
+      "GK",
+      "bhayangkara",
+      "T J E3",
+      "awan setho",
+      "A. RAHARJO"
+    ],
+    [
+      "M. Hargianto",
+      "IDN",
+      "MF",
+      "bhayangkara persija",
+      "T J E3",
+      "hargianto",
+      "M. HARGIANTO"
+    ],
+    [
+      "Ilham Udin Armaiyn",
+      "IDN",
+      "FW",
+      "bhayangkara psm arema malut",
+      "T J A E3",
+      "ilham udin",
+      "I. ARMAIYN"
+    ],
+    [
+      "Zulfiandi",
+      "IDN",
+      "MF",
+      "bhayangkara sriwijaya madura",
+      "T J E3",
+      "",
+      "ZULFIANDI"
+    ],
+    [
+      "Saddil Ramdani",
+      "IDN",
+      "FW",
+      "persela bhayangkara persib",
+      "T A E3",
+      "",
+      "S. RAMDANI"
+    ],
+    [
+      "Dendy Sulistyawan",
+      "IDN",
+      "FW",
+      "persela bhayangkara",
+      "T E3",
+      "",
+      "D. SULISTYAWAN"
+    ],
+    [
+      "Lee Yu-jun",
+      "KOR",
+      "MF",
+      "bhayangkara madura",
+      "N J E3",
+      "lee yujun",
+      "L. YU-JUN"
+    ],
+    [
+      "Radja Nainggolan",
+      "BEL",
+      "MF",
+      "bhayangkara",
+      "M E3",
+      "nainggolan",
+      "R. NAINGGOLAN"
+    ],
+    [
+      "Lerby Eliandry",
+      "IDN",
+      "FW",
+      "borneo bali madura",
+      "T E2 E3",
+      "",
+      "L. ELIANDRY"
+    ],
+    [
+      "Terens Puhiri",
+      "IDN",
+      "FW",
+      "borneo",
+      "T A E2 E3",
+      "",
+      "T. PUHIRI"
+    ],
+    [
+      "Fajar Fathur Rahman",
+      "IDN",
+      "DF",
+      "borneo",
+      "T E3",
+      "fajar fathurrahman",
+      "F. RAHMAN"
+    ],
+    [
+      "Diego Michiels",
+      "NED",
+      "DF",
+      "pelitajaya sriwijaya mitra borneo arema",
+      "N T E2 E3",
+      "",
+      "D. MICHIELS"
+    ],
+    [
+      "Matheus Pato",
+      "BRA",
+      "FW",
+      "borneo",
+      "S E3",
+      "",
+      "M. PATO"
+    ],
+    [
+      "Mariano Peralta",
+      "ARG",
+      "FW",
+      "borneo",
+      "E3",
+      "peralta",
+      "M. PERALTA"
+    ],
+    [
+      "Kei Hirose",
+      "JPN",
+      "MF",
+      "persela borneo",
+      "E3",
+      "",
+      "K. HIROSE"
+    ],
+    [
+      "Shane Smeltz",
+      "NZL",
+      "FW",
+      "borneo",
+      "M E3",
+      "",
+      "S. SMELTZ"
+    ],
+    [
+      "Slamet Nurcahyono",
+      "IDN",
+      "MF",
+      "pss persebaya persiba madura",
+      "T E1 E2 E3",
+      "",
+      "S. NURCAHYONO"
+    ],
+    [
+      "Bayu Gatra",
+      "IDN",
+      "MF",
+      "bali madura psm persela",
+      "T E2 E3",
+      "",
+      "B. GATRA"
+    ],
+    [
+      "Hugo Gomes",
+      "BRA",
+      "MF",
+      "madura dewa",
+      "E3",
+      "jaja",
+      "H. GOMES"
+    ],
+    [
+      "Peter Odemwingie",
+      "NGA",
+      "FW",
+      "madura",
+      "M E3",
+      "odemwingie",
+      "P. ODEMWINGIE"
+    ],
+    [
+      "Dimitar Mitkov",
+      "BUL",
+      "FW",
+      "madura",
+      "E3",
+      "mitkov",
+      "D. MITKOV"
+    ],
+    [
+      "Budi Sudarsono",
+      "IDN",
+      "FW",
+      "persebaya persija persik sriwijaya persib",
+      "T J A E1 E2",
+      "ular phyton si phyton",
+      "B. SUDARSONO"
+    ],
+    [
+      "Musikan",
+      "IDN",
+      "FW",
+      "persik",
+      "J E1",
+      "",
+      "MUSIKAN"
+    ],
+    [
+      "Harianto",
+      "IDN",
+      "MF",
+      "persik",
+      "J E1 E2",
+      "",
+      "HARIANTO"
+    ],
+    [
+      "Ronald Fagúndez",
+      "URY",
+      "MF",
+      "psm persik",
+      "J E1 E2",
+      "ronald fagundez",
+      "R. FAGÚNDEZ"
+    ],
+    [
+      "Tugiyo",
+      "IDN",
+      "FW",
+      "psis",
+      "T J E1",
+      "maradona purwodadi",
+      "TUGIYO"
+    ],
+    [
+      "Agung Setyabudi",
+      "IDN",
+      "DF",
+      "psis persebaya",
+      "T J E1",
+      "",
+      "A. SETYABUDI"
+    ],
+    [
+      "Pratama Arhan",
+      "IDN",
+      "DF",
+      "psis persija",
+      "T A E3",
+      "arhan",
+      "P. ARHAN"
+    ],
+    [
+      "Alfeandra Dewangga",
+      "IDN",
+      "DF",
+      "psis persib",
+      "T E3",
+      "dewangga",
+      "A. DEWANGGA"
+    ],
+    [
+      "Wahyu Prasetyo",
+      "IDN",
+      "DF",
+      "psis malut",
+      "T E3",
+      "hulk",
+      "W. PRASETYO"
+    ],
+    [
+      "Septian David Maulana",
+      "IDN",
+      "MF",
+      "mitra psis",
+      "T E2 E3",
+      "septian david",
+      "S. MAULANA"
+    ],
+    [
+      "Adi Satryo",
+      "IDN",
+      "GK",
+      "pss persik psis arema",
+      "T E3",
+      "",
+      "A. SATRYO"
+    ],
+    [
+      "Carlos Fortes",
+      "POR",
+      "FW",
+      "arema psis",
+      "E3",
+      "",
+      "C. FORTES"
+    ],
+    [
+      "Julio López",
+      "CHL",
+      "FW",
+      "psis persib psm persiba",
+      "E1 E2",
+      "julio lopez",
+      "J. LÓPEZ"
+    ],
+    [
+      "Choirul Huda",
+      "IDN",
+      "GK",
+      "persela",
+      "E1 E2 E3",
+      "",
+      "C. HUDA"
+    ],
+    [
+      "Márcio Souza",
+      "BRA",
+      "FW",
+      "persela semenpadang arema persib",
+      "E1 E2",
+      "marcio souza",
+      "M. SOUZA"
+    ],
+    [
+      "Bayu Pradana",
+      "IDN",
+      "MF",
+      "mitra barito",
+      "T E2 E3",
+      "",
+      "B. PRADANA"
+    ],
+    [
+      "Hendra Bayauw",
+      "IDN",
+      "FW",
+      "persija semenpadang mitra persikabo bali malut",
+      "T E2 E3",
+      "",
+      "H. BAYAUW"
+    ],
+    [
+      "Dian Agus Prasetyo",
+      "IDN",
+      "GK",
+      "pelitajaya arema barito mitra sriwijaya borneo persela",
+      "T E2 E3",
+      "",
+      "D. PRASETYO"
+    ],
+    [
+      "Jendry Pitoy",
+      "IDN",
+      "GK",
+      "persipura persija persib persebaya bhayangkara",
+      "T J E1 E2 E3",
+      "",
+      "J. PITOY"
+    ],
+    [
+      "Rivky Mokodompit",
+      "IDN",
+      "GK",
+      "persita persija sriwijaya mitra semenpadang psm persebaya dewa",
+      "E2 E3",
+      "",
+      "R. MOKODOMPIT"
+    ],
+    [
+      "Srđan Lopičić",
+      "MNE",
+      "MF",
+      "persela persebaya persiba borneo arema persib",
+      "E2 E3",
+      "srdan lopicic lopicic",
+      "S. LOPIČIĆ"
+    ],
+    [
+      "Mohamed Sissoko",
+      "MLI",
+      "MF",
+      "mitra",
+      "M E3",
+      "momo sissoko",
+      "M. SISSOKO"
+    ],
+    [
+      "Hengky Ardiles",
+      "IDN",
+      "DF",
+      "semenpadang",
+      "T E1 E2 E3",
+      "",
+      "H. ARDILES"
+    ],
+    [
+      "Edward Wilson Junior",
+      "LBR",
+      "FW",
+      "semenpadang",
+      "E2",
+      "",
+      "E. JUNIOR"
+    ],
+    [
+      "Didier Zokora",
+      "CIV",
+      "MF",
+      "semenpadang",
+      "M E3",
+      "zokora",
+      "D. ZOKORA"
+    ],
+    [
+      "Rizky Pora",
+      "IDN",
+      "MF",
+      "persita barito",
+      "T E2 E3",
+      "",
+      "R. PORA"
+    ],
+    [
+      "Bagas Kaffa",
+      "IDN",
+      "DF",
+      "barito",
+      "E3",
+      "",
+      "B. KAFFA"
+    ],
+    [
+      "Egy Maulana Vikri",
+      "IDN",
+      "FW",
+      "dewa",
+      "T A E3",
+      "egy",
+      "E. VIKRI"
+    ],
+    [
+      "Septian Bagaskara",
+      "IDN",
+      "FW",
+      "persik dewa",
+      "T E3",
+      "",
+      "S. BAGASKARA"
+    ],
+    [
+      "Rafael Struick",
+      "NED",
+      "FW",
+      "dewa",
+      "N T E3",
+      "struick",
+      "R. STRUICK"
+    ],
+    [
+      "Ivar Jenner",
+      "NED",
+      "MF",
+      "dewa",
+      "N T E3",
+      "jenner",
+      "I. JENNER"
+    ],
+    [
+      "Alex Martins",
+      "BRA",
+      "FW",
+      "bhayangkara dewa",
+      "S E3",
+      "",
+      "A. MARTINS"
+    ],
+    [
+      "Sonny Stevens",
+      "NED",
+      "GK",
+      "dewa",
+      "E3",
+      "",
+      "S. STEVENS"
+    ],
+    [
+      "Alexis Messidoro",
+      "ARG",
+      "MF",
+      "persis dewa",
+      "E3",
+      "messidoro",
+      "A. MESSIDORO"
+    ],
+    [
+      "Denilson Junior",
+      "BRA",
+      "FW",
+      "dewa",
+      "E3",
+      "denilson pereira",
+      "D. JUNIOR"
+    ],
+    [
+      "Jean Mangabeira",
+      "BRA",
+      "MF",
+      "dewa",
+      "E3",
+      "mangabeira",
+      "J. MANGABEIRA"
+    ],
+    [
+      "Alexandre Ramalingom",
+      "COM",
+      "FW",
+      "persita",
+      "E3",
+      "ramalingom",
+      "A. RAMALINGOM"
+    ],
+    [
+      "Hokky Caraka",
+      "IDN",
+      "FW",
+      "pss",
+      "T E3",
+      "",
+      "H. CARAKA"
+    ],
+    [
+      "Manahati Lestusen",
+      "IDN",
+      "DF",
+      "persebaya barito persikabo malut",
+      "T E2 E3",
+      "",
+      "M. LESTUSEN"
+    ],
+    [
+      "Abduh Lestaluhu",
+      "IDN",
+      "DF",
+      "persija persikabo persis pss",
+      "T E2 E3",
+      "",
+      "A. LESTALUHU"
+    ],
+    [
+      "Osas Saha",
+      "NGA",
+      "FW",
+      "psms semenpadang persija persikabo psm bhayangkara",
+      "N T E2 E3",
+      "osas marvel",
+      "O. SAHA"
+    ],
+    [
+      "Markus Horison",
+      "IDN",
+      "GK",
+      "psms persik arema persib",
+      "T E1 E2",
+      "markus haris maulana",
+      "M. HORISON"
+    ],
+    [
+      "Saktiawan Sinaga",
+      "IDN",
+      "FW",
+      "psms persik semenpadang mitra borneo",
+      "T E1 E2",
+      "",
+      "S. SINAGA"
+    ],
+    [
+      "Legimin Raharjo",
+      "IDN",
+      "MF",
+      "psms persik arema pelitajaya",
+      "T E1 E2 E3",
+      "",
+      "L. RAHARJO"
+    ],
+    [
+      "Cristian Carrasco",
+      "CHL",
+      "FW",
+      "psms persebaya persija persita persipura",
+      "E1 E2",
+      "spiderman",
+      "C. CARRASCO"
+    ],
+    [
+      "Patricio Jiménez",
+      "CHL",
+      "DF",
+      "semenpadang persib sriwijaya psms",
+      "E1 E2",
+      "patricio jimenez",
+      "P. JIMÉNEZ"
+    ],
+    [
+      "Safee Sali",
+      "MAS",
+      "FW",
+      "pelitajaya",
+      "E2",
+      "",
+      "S. SALI"
+    ],
+    [
+      "Roger Milla",
+      "CMR",
+      "FW",
+      "pelitajaya",
+      "M E1",
+      "",
+      "R. MILLA"
+    ],
+    [
+      "Mario Kempes",
+      "ARG",
+      "FW",
+      "pelitajaya",
+      "M E1",
+      "el matador",
+      "M. KEMPES"
+    ],
+    [
+      "Peri Sandria",
+      "IDN",
+      "FW",
+      "bandungraya",
+      "T J S E1",
+      "",
+      "P. SANDRIA"
+    ],
+    [
+      "Ajat Sudrajat",
+      "IDN",
+      "FW",
+      "bandungraya",
+      "T J E1",
+      "",
+      "A. SUDRAJAT"
+    ],
+    [
+      "Dejan Gluščević",
+      "SRB",
+      "FW",
+      "bandungraya",
+      "J S E1",
+      "dejan glusevic",
+      "D. GLUŠČEVIĆ"
+    ],
+    [
+      "Aleksandar Rakić",
+      "MNE",
+      "FW",
+      "persikabo madura barito",
+      "S E3",
+      "rakic",
+      "A. RAKIĆ"
+    ],
+    [
+      "Ramiro Fergonzi",
+      "ARG",
+      "FW",
+      "bhayangkara persita persik",
+      "E3",
+      "fergonzi",
+      "R. FERGONZI"
+    ],
+    [
+      "Moussa Sidibé",
+      "MLI",
+      "FW",
+      "persis",
+      "E3",
+      "moussa sidibe",
+      "M. SIDIBÉ"
+    ]
+  ]
+}

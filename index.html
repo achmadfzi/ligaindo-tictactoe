@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiki-Taka-Toe Liga Indonesia 1995–2026</title>
+  <meta name="description" content="Tic-tac-toe sepak bola khusus pemain Liga Indonesia 1995–2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-a">LIGAINDO</span><span class="brand-b">.GAMES</span></div>
+
+      <div class="side-title">MODE PERMAINAN</div>
+      <button class="side-item" data-action="new-bot"><span class="side-ico">🤖</span>Lawan Komputer</button>
+      <button class="side-item" data-action="new-local"><span class="side-ico">👥</span>2 Pemain (1 Perangkat)</button>
+      <button class="side-item" data-action="new-online"><span class="side-ico">🌐</span>Online (Kode Room)</button>
+      <button class="side-item" data-action="new-daily"><span class="side-ico">📅</span>Tantangan Harian</button>
+
+      <div class="side-title">MENU</div>
+      <button class="side-item" data-action="setup"><span class="side-ico">⚙️</span>Pengaturan Game</button>
+      <button class="side-item" data-action="newgrid"><span class="side-ico">🔀</span>Acak Grid Baru</button>
+      <button class="side-item" data-action="database"><span class="side-ico">📋</span>Database Pemain</button>
+      <button class="side-item" data-action="rules"><span class="side-ico">❓</span>Cara Bermain</button>
+
+      <div class="side-stats" id="side-stats"></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <h1>TIKI TAKA TOE</h1>
+        <div class="subtitle">LIGA INDONESIA · 1995 – 2026</div>
+      </header>
+
+      <section class="game">
+        <div class="controls">
+          <div class="scorecol">
+            <div class="scorebar" id="scorebar"></div>
+            <div class="roundbar" id="roundbar"></div>
+          </div>
+          <div class="turnbox" id="turnbox"></div>
+        </div>
+        <div class="result" id="result" hidden></div>
+        <div class="board" id="board"></div>
+        <div class="tech" id="tech"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toasts"></div>
+
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/categories.js"></script>
+  <script src="js/online.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
