@@ -89,13 +89,24 @@
   };
   const availAnswers = (i) => answers(i).filter((p) => !S.used.has(p.id));
 
+  function setMobileMenu(open) {
+    const sb = $("#sidebar");
+    const btn = $("#menu-toggle");
+    if (!sb || !btn) return;
+    sb.classList.toggle("open", !!open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? "✕ Tutup" : "☰ Menu";
+  }
+
   function showView(v) {
+    const changed = S.view !== v;
     S.view = v;
     $("#home-view").hidden = v !== "home";
     $("#game-view").hidden = v !== "game";
     if (v === "home") clearTimers();
+    setMobileMenu(false);
     renderSideStats();
-    window.scrollTo({ top: 0, behavior: "instant" });
+    if (changed) window.scrollTo({ top: 0, behavior: "instant" });
   }
 
   function renderHome() {
@@ -178,7 +189,7 @@
     S.timerSec = st.timerSec;
     S.timeLeft = st.timeLeft;
     renderTech();
-    showView("game");
+    if (S.view !== "game") showView("game");
     renderAll();
     if (!S.over && S.timerSec > 0) S.tick = setInterval(onTick, 1000);
     if (msg.toast) toast(msg.toast, msg.toastKind || "");
@@ -725,6 +736,7 @@
     return bd;
   }
   function closeModal(name) {
+    if (name === "search" && document.activeElement && document.activeElement.blur) document.activeElement.blur();
     $$(`.backdrop[data-modal="${name}"]`).forEach((m) => m.remove());
   }
   function closeAllModals() {
@@ -786,7 +798,9 @@
           if (li) choosePlayer(i, list[+li.dataset.k], turnId);
         });
         draw();
-        setTimeout(() => input.focus(), 30);
+        setTimeout(() => {
+          try { input.focus({ preventScroll: true }); } catch { input.focus(); }
+        }, 30);
       }
     );
   }
@@ -1167,9 +1181,14 @@
     if (h === "rules") openRules();
   });
 
+  $("#menu-toggle").addEventListener("click", () => {
+    setMobileMenu(!$("#sidebar").classList.contains("open"));
+  });
+
   $(".sidebar").addEventListener("click", (e) => {
     const b = e.target.closest("[data-action]");
     if (!b) return;
+    setMobileMenu(false);
     const a = b.dataset.action;
     if (a === "home") return goHome();
     if (a === "new-bot") openSetup("bot");

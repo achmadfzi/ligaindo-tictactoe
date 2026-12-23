@@ -24,8 +24,11 @@ button { font-family: inherit; }
 
 /* ---------- Sidebar ---------- */
 .sidebar { background: var(--side); padding: 22px 14px; border-right: 1px solid var(--line); position: sticky; top: 0; height: 100vh; overflow: auto; }
+.side-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .brand { font-family: var(--display); font-size: 34px; letter-spacing: .5px; padding: 0 8px 10px; background: none; border: 0; color: #fff; cursor: pointer; text-align: left; display: block; width: 100%; }
 .brand-a { color: var(--accent); }
+.menu-toggle { display: none; background: #261647; border: 1.5px solid #432e73; color: #fff; font-weight: 800; font-size: 14px; padding: 7px 12px; border-radius: 9px; cursor: pointer; white-space: nowrap; }
+.menu-toggle:hover { background: #362261; }
 .side-title { font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: .6px; margin: 22px 8px 8px; }
 .side-item { display: flex; align-items: center; gap: 12px; width: 100%; background: none; border: 0; color: #fff; font-weight: 700; font-size: 15.5px; padding: 9px 10px; border-radius: 10px; cursor: pointer; text-align: left; }
 .side-item:hover { background: #24163f; }
@@ -249,18 +252,25 @@ h1 { font-family: var(--display); font-weight: 400; font-size: 42px; margin: 0; 
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
   .app { grid-template-columns: minmax(0, 1fr); }
-  .sidebar { position: static; height: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 12px; width: 100%; }
-  .brand { width: 100%; font-size: 28px; padding-bottom: 4px; }
+  .sidebar { position: sticky; top: 0; z-index: 30; height: auto; padding: 10px 14px; width: 100%; border-right: 0; border-bottom: 1px solid var(--line); overflow: visible; }
+  .brand { width: auto; font-size: 26px; padding: 0; line-height: 1; }
+  .menu-toggle { display: inline-flex; align-items: center; gap: 6px; }
+  .side-nav { display: none; flex-wrap: wrap; gap: 6px; padding-top: 10px; margin-top: 10px; border-top: 1px solid var(--line); }
+  .sidebar.open .side-nav { display: flex; }
   .side-title, .side-stats { display: none; }
   .side-item { width: auto; font-size: 13px; padding: 6px 10px 6px 6px; background: #1f1238; }
-  .side-ico { width: 30px; height: 30px; font-size: 16px; }
+  .side-ico { width: 28px; height: 28px; font-size: 15px; }
 }
 @media (max-width: 560px) {
-  .home { width: calc(100vw - 24px); padding-top: 16px; }
+  .topbar { padding: 8px 10px 7px; }
+  h1 { font-size: 30px; }
+  .subtitle { font-size: 10.5px; }
+  .backdrop[data-modal="search"] { align-items: flex-start; padding-top: 18px; }
+  .home { width: calc(100vw - 24px); padding-top: 14px; }
   .hero { padding: 22px 16px 20px; }
   .hero-stats { grid-template-columns: repeat(2, 1fr); }
   .mode-grid { grid-template-columns: 1fr; }
-  .game { width: calc(100vw - 24px); padding-top: 16px; }
+  .game { width: calc(100vw - 24px); padding-top: 12px; }
   .controls { min-height: 0; margin-bottom: 14px; }
   .scorecol { width: 100%; }
   .scorebar { font-size: 15px; height: 38px; width: 100%; }

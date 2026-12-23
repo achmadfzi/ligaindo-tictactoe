@@ -8,28 +8,33 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link rel="stylesheet" href="css/style.css?v=3" />
 </head>
 <body>
   <div class="app">
-    <aside class="sidebar">
-      <button type="button" class="brand" data-action="home"><span class="brand-a">LIGAINDO</span><span class="brand-b">.GAMES</span></button>
+    <aside class="sidebar" id="sidebar">
+      <div class="side-top">
+        <button type="button" class="brand" data-action="home"><span class="brand-a">LIGAINDO</span><span class="brand-b">.GAMES</span></button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="side-nav">☰ Menu</button>
+      </div>
 
-      <button class="side-item" data-action="home"><span class="side-ico">🏠</span>Beranda</button>
+      <div class="side-nav" id="side-nav">
+        <button class="side-item" data-action="home"><span class="side-ico">🏠</span>Beranda</button>
 
-      <div class="side-title">MODE PERMAINAN</div>
-      <button class="side-item" data-action="new-online"><span class="side-ico">🌐</span>Online (Kode Room)</button>
-      <button class="side-item" data-action="new-bot"><span class="side-ico">🤖</span>Lawan Komputer</button>
-      <button class="side-item" data-action="new-local"><span class="side-ico">👥</span>2 Pemain (1 Perangkat)</button>
-      <button class="side-item" data-action="new-daily"><span class="side-ico">📅</span>Tantangan Harian</button>
+        <div class="side-title">MODE PERMAINAN</div>
+        <button class="side-item" data-action="new-online"><span class="side-ico">🌐</span>Online (Kode Room)</button>
+        <button class="side-item" data-action="new-bot"><span class="side-ico">🤖</span>Lawan Komputer</button>
+        <button class="side-item" data-action="new-local"><span class="side-ico">👥</span>2 Pemain (1 Perangkat)</button>
+        <button class="side-item" data-action="new-daily"><span class="side-ico">📅</span>Tantangan Harian</button>
 
-      <div class="side-title">MENU</div>
-      <button class="side-item" data-action="setup"><span class="side-ico">⚙️</span>Pengaturan Game</button>
-      <button class="side-item" data-action="newgrid"><span class="side-ico">🔀</span>Acak Grid Baru</button>
-      <button class="side-item" data-action="database"><span class="side-ico">📋</span>Database Pemain</button>
-      <button class="side-item" data-action="rules"><span class="side-ico">❓</span>Cara Bermain</button>
+        <div class="side-title">MENU</div>
+        <button class="side-item" data-action="setup"><span class="side-ico">⚙️</span>Pengaturan Game</button>
+        <button class="side-item" data-action="newgrid"><span class="side-ico">🔀</span>Acak Grid Baru</button>
+        <button class="side-item" data-action="database"><span class="side-ico">📋</span>Database Pemain</button>
+        <button class="side-item" data-action="rules"><span class="side-ico">❓</span>Cara Bermain</button>
 
-      <div class="side-stats" id="side-stats"></div>
+        <div class="side-stats" id="side-stats"></div>
+      </div>
     </aside>
 
     <main class="main">
@@ -117,9 +122,9 @@
   <div id="toasts"></div>
 
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
-  <script src="js/data.js?v=2"></script>
-  <script src="js/categories.js?v=2"></script>
-  <script src="js/online.js?v=2"></script>
-  <script src="js/game.js?v=2"></script>
+  <script src="js/data.js?v=3"></script>
+  <script src="js/categories.js?v=3"></script>
+  <script src="js/online.js?v=3"></script>
+  <script src="js/game.js?v=3"></script>
 </body>
 </html>
