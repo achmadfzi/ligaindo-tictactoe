@@ -13,12 +13,14 @@
 <body>
   <div class="app">
     <aside class="sidebar">
-      <div class="brand"><span class="brand-a">LIGAINDO</span><span class="brand-b">.GAMES</span></div>
+      <button type="button" class="brand" data-action="home"><span class="brand-a">LIGAINDO</span><span class="brand-b">.GAMES</span></button>
+
+      <button class="side-item" data-action="home"><span class="side-ico">🏠</span>Beranda</button>
 
       <div class="side-title">MODE PERMAINAN</div>
+      <button class="side-item" data-action="new-online"><span class="side-ico">🌐</span>Online (Kode Room)</button>
       <button class="side-item" data-action="new-bot"><span class="side-ico">🤖</span>Lawan Komputer</button>
       <button class="side-item" data-action="new-local"><span class="side-ico">👥</span>2 Pemain (1 Perangkat)</button>
-      <button class="side-item" data-action="new-online"><span class="side-ico">🌐</span>Online (Kode Room)</button>
       <button class="side-item" data-action="new-daily"><span class="side-ico">📅</span>Tantangan Harian</button>
 
       <div class="side-title">MENU</div>
@@ -36,7 +38,67 @@
         <div class="subtitle">LIGA INDONESIA · 1995 – 2026</div>
       </header>
 
-      <section class="game">
+      <section class="home" id="home-view">
+        <div class="hero">
+          <div class="hero-badge" id="hero-ball"></div>
+          <div class="hero-kicker">EDISI KHUSUS SEPAKBOLA INDONESIA</div>
+          <h2 class="hero-title">DUEL PENGETAHUAN PEMAIN<br><span>LIGA INDONESIA 1995–2026</span></h2>
+          <p class="hero-desc">Tebak pemain yang memenuhi dua kategori sekaligus di papan 3×3 — dari legenda Ligina 1995, era ISL, hingga bintang BRI Super League 2026.</p>
+          <div class="hero-stats" id="home-stats"></div>
+        </div>
+
+        <div class="home-section-title">PILIH MODE PERMAINAN</div>
+        <div class="mode-grid">
+          <button type="button" class="mode-card featured" data-home="online">
+            <div class="mode-top"><span class="mode-ico">🌐</span><span class="mode-pill accent">BARENG TEMAN</span></div>
+            <div class="mode-name">ONLINE (KODE ROOM)</div>
+            <p class="mode-desc">Buat room atau gabung pakai kode 5 huruf untuk duel 3 ronde real-time beda HP/laptop.</p>
+            <span class="mode-cta">Buat / Gabung Room →</span>
+          </button>
+
+          <button type="button" class="mode-card" data-home="bot">
+            <div class="mode-top"><span class="mode-ico">🤖</span><span class="mode-pill">3 RONDE / BABAK</span></div>
+            <div class="mode-name">LAWAN KOMPUTER</div>
+            <p class="mode-desc">Tantang Bot (Mudah, Sedang, Sulit) dalam 3 ronde dengan papan kategori acak bervariasi.</p>
+            <span class="mode-cta">Mulai Lawan Bot →</span>
+          </button>
+
+          <button type="button" class="mode-card" data-home="local">
+            <div class="mode-top"><span class="mode-ico">👥</span><span class="mode-pill">1 PERANGKAT</span></div>
+            <div class="mode-name">2 PEMAIN LOKAL</div>
+            <p class="mode-desc">Main bergantian bersama teman di satu layar — 3 ronde per babak untuk menentukan pemenang.</p>
+            <span class="mode-cta">Main Berdua →</span>
+          </button>
+
+          <button type="button" class="mode-card" data-home="daily">
+            <div class="mode-top"><span class="mode-ico">📅</span><span class="mode-pill">SOLO 9 KOTAK</span></div>
+            <div class="mode-name">TANTANGAN HARIAN</div>
+            <p class="mode-desc">Papan spesial harian yang sama untuk semua pemain hari ini. Isi 9 kotak dengan maks 3 salah!</p>
+            <span class="mode-cta">Main Grid Hari Ini →</span>
+          </button>
+        </div>
+
+        <div class="home-cats">
+          <div class="home-section-title">VARIASI KATEGORI DI PAPAN</div>
+          <div class="cat-pills">
+            <span>🏟️ 28 Klub Liga Indonesia</span>
+            <span>🌍 18 Negara &amp; 5 Kawasan</span>
+            <span>🤝 Rekan Setim Bepe, Boaz, El Loco &amp; Klok</span>
+            <span>🏆 Juara &amp; Top Skor Liga</span>
+            <span>🦅 Timnas &amp; Naturalisasi</span>
+            <span>📅 Era 1995–2007 · 2008–2015 · 2017–2026</span>
+            <span>🧳 Kelana 4+ Klub &amp; Marquee Player</span>
+            <span>⚽ Posisi (Kiper, Bek, Gelandang, Penyerang)</span>
+          </div>
+        </div>
+
+        <div class="home-footer">
+          <button type="button" class="btn btn-ghost" data-home="database">📋 Jelajahi Database Pemain</button>
+          <button type="button" class="btn btn-ghost" data-home="rules">❓ Cara Bermain</button>
+        </div>
+      </section>
+
+      <section class="game" id="game-view" hidden>
         <div class="controls">
           <div class="scorecol">
             <div class="scorebar" id="scorebar"></div>

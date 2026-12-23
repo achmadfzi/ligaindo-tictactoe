@@ -36,6 +36,7 @@
   })();
 
   const S = {
+    view: "home",
     mode: saved.mode || "bot",
     level: saved.level || "sedang",
     gridDiff: saved.gridDiff || "normal",
@@ -87,6 +88,36 @@
     return PLAYERS.filter((p) => r.test(p) && c.test(p));
   };
   const availAnswers = (i) => answers(i).filter((p) => !S.used.has(p.id));
+
+  function showView(v) {
+    S.view = v;
+    $("#home-view").hidden = v !== "home";
+    $("#game-view").hidden = v !== "game";
+    if (v === "home") clearTimers();
+    renderSideStats();
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  function renderHome() {
+    const clubs = new Set(PLAYERS.flatMap((p) => p.clubs)).size;
+    $("#hero-ball").innerHTML = C.BALL_SVG;
+    $("#home-stats").innerHTML =
+      `<div class="hstat"><b>${PLAYERS.length.toLocaleString("id-ID")}</b><span>PEMAIN</span></div>` +
+      `<div class="hstat"><b>${clubs}</b><span>KLUB LIGA INDO</span></div>` +
+      `<div class="hstat"><b>${C.all.length}</b><span>KATEGORI AKTIF</span></div>` +
+      `<div class="hstat"><b>3</b><span>RONDE / BABAK</span></div>`;
+  }
+
+  function goHome() {
+    if (S.mode === "online" && S.onlineConnected) {
+      if (!confirm("Keluar dari room online dan kembali ke Beranda?")) return;
+      leaveOnline();
+    } else if (S.mode === "online" && S.roomCode) {
+      leaveOnline();
+    }
+    closeAllModals();
+    showView("home");
+  }
 
   // ---------- Online Sync (Host-Authoritative) ----------
   function packState() {
@@ -147,6 +178,7 @@
     S.timerSec = st.timerSec;
     S.timeLeft = st.timeLeft;
     renderTech();
+    showView("game");
     renderAll();
     if (!S.over && S.timerSec > 0) S.tick = setInterval(onTick, 1000);
     if (msg.toast) toast(msg.toast, msg.toastKind || "");
@@ -232,6 +264,7 @@
     S.starter = "O";
     S.started = true;
     saveSettings();
+    showView("game");
     newRound();
   }
 
@@ -671,7 +704,8 @@
     const clubs = new Set(PLAYERS.flatMap((p) => p.clubs)).size;
     $("#side-stats").innerHTML = `<b>${PLAYERS.length.toLocaleString("id-ID")}</b> pemain<br><b>${clubs}</b> klub Liga Indonesia<br><b>${C.all.length}</b> kategori aktif<br><span style="font-size:12px">Sumber: kurasi + Wikidata</span>`;
     $$(".side-item").forEach((b) => b.classList.remove("active"));
-    const a = $(`.side-item[data-action="new-${S.mode}"]`);
+    const key = S.view === "home" ? "home" : `new-${S.mode}`;
+    const a = $(`.side-item[data-action="${key}"]`);
     if (a) a.classList.add("active");
   }
 
@@ -977,7 +1011,7 @@
       `<div class="seg" data-key="${key}">${opts.map(([v, l]) => `<button type="button" data-v="${v}" class="${String(st[key]) === String(v) ? "on" : ""}">${l}</button>`).join("")}</div>`;
     openModal(
       "setup",
-      `<div class="modal-head"><h2>PENGATURAN GAME</h2>${S.started ? '<button class="xbtn" data-close>✕</button>' : ""}</div>
+      `<div class="modal-head"><h2>PENGATURAN GAME</h2><button class="xbtn" data-close>✕</button></div>
        <div class="modal-body">
          <div class="field"><label>MODE</label>${seg("mode", [["bot", "🤖 Lawan Komputer"], ["local", "👥 2 Pemain (1 Perangkat)"], ["daily", "📅 Tantangan Harian"]])}</div>
          <div class="field" data-for="bot"><label>LEVEL BOT</label>${seg("level", [["mudah", "Mudah"], ["sedang", "Sedang"], ["sulit", "Sulit"]])}</div>
@@ -1018,7 +1052,7 @@
           startMatch();
         };
       },
-      { noClose: !S.started }
+      { noClose: false }
     );
   }
 
@@ -1117,23 +1151,43 @@
     if (b.dataset.act === "giveup") endRound(null, null);
   });
 
+  $("#home-view").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-home]");
+    if (!b) return;
+    const h = b.dataset.home;
+    if (h === "online") openOnlineModal();
+    if (h === "bot") openSetup("bot");
+    if (h === "local") openSetup("local");
+    if (h === "daily") {
+      leaveOnline();
+      S.mode = "daily";
+      startMatch();
+    }
+    if (h === "database") openDatabase();
+    if (h === "rules") openRules();
+  });
+
   $(".sidebar").addEventListener("click", (e) => {
     const b = e.target.closest("[data-action]");
     if (!b) return;
     const a = b.dataset.action;
+    if (a === "home") return goHome();
     if (a === "new-bot") openSetup("bot");
     if (a === "new-local") openSetup("local");
     if (a === "new-online") openOnlineModal();
     if (a === "new-daily") {
       leaveOnline();
       S.mode = "daily";
-      renderSideStats();
       startMatch();
     }
     if (a === "setup") openSetup();
     if (a === "database") openDatabase();
     if (a === "rules") openRules();
     if (a === "newgrid") {
+      if (S.view === "home") {
+        S.mode = "bot";
+        return startMatch();
+      }
       if (S.mode === "online") {
         if (!isHost()) return toast("Hanya pembuat room (host) yang bisa mengacak grid baru.", "warn");
         if (!S.onlineConnected) return openOnlineModal();
@@ -1147,7 +1201,6 @@
       }
       if (S.mode === "daily") {
         S.mode = "bot";
-        renderSideStats();
         return startMatch();
       }
       if (S.matchOver) startMatch();
@@ -1158,21 +1211,13 @@
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") ["search", "answers", "rules", "db", "online"].forEach(closeModal);
+    if (e.key === "Escape") ["search", "answers", "rules", "db", "online", "setup"].forEach(closeModal);
   });
 
   // ---------- Init ----------
   if (S.mode === "online") S.mode = "bot";
-  renderSideStats();
-  startMatch();
-  // Tunda hitungan mundur pada giliran pertama sampai pemain mulai berinteraksi
-  clearTimers();
-  const wakeTimer = () => {
-    if (!S.over && S.mode !== "daily" && S.mode !== "online" && S.timerSec > 0 && !S.tick && isHumanTurn()) {
-      S.tick = setInterval(onTick, 1000);
-    }
-  };
-  $("#board").addEventListener("click", wakeTimer, { once: true });
+  renderHome();
+  showView("home");
 
   // Jika dibuka lewat link undangan (?room=XXXXX), langsung buka tab Gabung Room
   try {
