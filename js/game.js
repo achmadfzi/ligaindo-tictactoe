@@ -874,7 +874,7 @@
            <div class="status-box" id="joinStatus" hidden></div>
          </div>
 
-         <p class="hint" style="margin:14px 0 0">Koneksi langsung antar browser (WebRTC / PeerJS) — gratis tanpa server. Kedua pemain cukup terhubung ke internet.</p>
+         <p class="hint" style="margin:14px 0 0">Koneksi lewat WebSocket terenkripsi (WSS) — lancar lintas Wi-Fi, jaringan seluler berbeda, dan beda kota.</p>
        </div>`,
       (m) => {
         const syncTabs = () => {

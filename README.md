@@ -11,7 +11,7 @@ Cukup buka `index.html` di browser (klik dua kali). Tidak perlu instalasi atau s
 - 4 mode permainan:
   - **Lawan Komputer** (Mudah / Sedang / Sulit)
   - **2 Pemain** di satu perangkat
-  - **Online (Kode Room)** — main bareng teman lintas HP/laptop via kode room 5 karakter atau link undangan (`?room=XXXXX`) menggunakan PeerJS/WebRTC (gratis tanpa server backend)
+  - **Online (Kode Room)** — main bareng teman lintas HP/laptop & lintas jaringan berbeda via kode room 5 karakter atau link undangan (`?room=XXXXX`) menggunakan WebSocket terenkripsi (MQTT over WSS)
   - **Tantangan Harian** (Solo 9 kotak dengan grid harian yang sama untuk tanggal hari ini)
 - Pilihan variasi kategori: **Campuran**, **Negara, Prestasi & Era**, atau **Khusus Antar Klub**.
 - Setelah ronde selesai, klik kotak untuk melihat semua jawaban, atau buka **Database Pemain**.
