@@ -159,6 +159,36 @@
     icon: () => emoji("🧳"),
     test: (p) => p.clubs.length >= 4,
   });
+  cats.push({
+    id: "feat:PETUALANG",
+    type: "feat",
+    label: "PETUALANG 5+ KLUB",
+    name: "Petualang 5+ Klub",
+    desc: "<b>Petualang 5+ Klub</b>: pemain yang pernah membela minimal 5 klub berbeda di kasta tertinggi Liga Indonesia.",
+    icon: () => emoji("🧭"),
+    test: (p) => p.clubs.length >= 5,
+  });
+
+  // Kategori Wilayah Klub Indonesia (unik khas Liga Indonesia!)
+  const CLUB_REGIONS = [
+    ["JATIM", "KLUB JAWA TIMUR", "🌋", ["arema", "persebaya", "persik", "persela", "madura", "petrokimia"], "Arema, Persebaya, Persik, Persela, Madura United, atau Petrokimia Putra"],
+    ["SUMATERA", "KLUB SUMATERA", "🐅", ["sriwijaya", "semenpadang", "psms"], "Sriwijaya FC, Semen Padang, atau PSMS Medan"],
+    ["KALIMANTAN", "KLUB KALIMANTAN", "🌴", ["borneo", "barito", "mitra", "persiba"], "Borneo FC, Barito Putera, Mitra Kukar, atau Persiba Balikpapan"],
+    ["TIMUR", "KLUB IND. TIMUR", "🌅", ["psm", "persipura", "bali", "malut"], "PSM Makassar, Persipura Jayapura, Bali United, atau Malut United"],
+    ["JATENG", "KLUB JATENG/DIY", "🏛️", ["psis", "pss", "persis"], "PSIS Semarang, PSS Sleman, atau Persis Solo"],
+  ];
+  const CLUB_REG_MAP = Object.fromEntries(CLUB_REGIONS.map(([k, , , list]) => [k, list]));
+  CLUB_REGIONS.forEach(([k, label, ic, list, descClubs]) =>
+    cats.push({
+      id: "creg:" + k,
+      type: "clubreg",
+      label,
+      name: label,
+      desc: `<b>${label}</b>: pernah membela salah satu dari ${descClubs}.`,
+      icon: () => emoji(ic),
+      test: (p) => p.clubs.some((c) => list.includes(c)),
+    })
+  );
 
   // Kategori "Rekan Setim" (seperti PLAYED WITH ... di Footy Tiki-Taka-Toe)
   [
@@ -207,11 +237,15 @@
 
   function compatible(a, b) {
     if (a === b) return false;
-    if (a.type === b.type && (a.type === "nation" || a.type === "pos" || a.type === "era" || a.type === "teammate")) return false;
+    if (a.type === b.type && (a.type === "nation" || a.type === "pos" || a.type === "era" || a.type === "teammate" || a.type === "clubreg")) return false;
     const ids = [a.id, b.id];
+    if (ids.includes("feat:KELANA") && ids.includes("feat:PETUALANG")) return false;
     if (ids.includes("feat:ASING") && (a.type === "nation" || b.type === "nation" || ids.includes("feat:N") || ids.includes("feat:P") || ids.includes("feat:A") || ids.includes("feat:T"))) return false;
     if (ids.includes("feat:P") && (a.type === "nation" || b.type === "nation" || ids.includes("feat:N"))) return false;
     if (ids.includes("feat:A") && (a.type === "nation" || b.type === "nation")) return false;
+    // Jangan pasangkan klub dengan wilayah klubnya sendiri (mis. AREMA × KLUB JAWA TIMUR)
+    if (a.type === "club" && b.type === "clubreg" && CLUB_REG_MAP[b.id.slice(5)].includes(a.id.slice(5))) return false;
+    if (b.type === "club" && a.type === "clubreg" && CLUB_REG_MAP[a.id.slice(5)].includes(b.id.slice(5))) return false;
     return true;
   }
 
@@ -237,24 +271,33 @@
   }
 
   // Gaya variasi grid:
-  // - "mixed"   : campuran seimbang (2–3 klub + 3–4 kategori non-klub: negara, prestasi, rekan setim, era, posisi)
-  // - "nonclub" : fokus non-klub (0–1 klub + 5–6 kategori negara, prestasi, rekan setim, era, posisi)
-  // - "clubs"   : fokus duel antar klub (5–6 klub)
+  // Bobot disetel merata agar tidak ada kategori kecil (rekan setim / era / posisi) yang mendominasi papan.
   const STYLES = {
-    mixed:   { minClub: 2, maxClub: 3, weights: { club: 1.3, nation: 1.5, feat: 2.2, teammate: 2.5, era: 1.4, pos: 1.2 } },
-    nonclub: { minClub: 0, maxClub: 1, weights: { club: 0.35, nation: 1.9, feat: 2.6, teammate: 3.0, era: 1.8, pos: 1.5 } },
-    clubs:   { minClub: 5, maxClub: 6, weights: { club: 8.0, nation: 0.6, feat: 0.5, teammate: 0.4, era: 0.3, pos: 0.2 } },
+    mixed:   { minClub: 1, maxClub: 4, weights: { club: 1.5, clubreg: 1.3, nation: 1.6, feat: 1.3, teammate: 0.4, era: 0.6, pos: 0.45 } },
+    nonclub: { minClub: 0, maxClub: 1, weights: { club: 0.35, clubreg: 1.7, nation: 1.9, feat: 1.7, teammate: 0.65, era: 0.85, pos: 0.65 } },
+    clubs:   { minClub: 5, maxClub: 6, weights: { club: 8.0, clubreg: 0.8, nation: 0.6, feat: 0.5, teammate: 0.25, era: 0.3, pos: 0.2 } },
   };
 
-  function pickWeighted(pool, n, rng, W) {
+  // Memori anti-ulang agar 3 ronde dalam 1 babak selalu terasa segar dan tidak mengulang kategori yang sama
+  const recentQueue = [];
+  const MAX_RECENT = 15;
+
+  function pickWeighted(pool, n, rng, W, recentSet) {
     const res = [];
     const p = pool.slice();
     while (res.length < n && p.length) {
-      const tot = p.reduce((s, c) => s + (W[c.type] || 1), 0);
+      const weightOf = (c) => {
+        let w = W[c.type] || 1;
+        // Sedikit turunkan bobot kategori sangat luas agar kategori spesifik (negara, klub wilayah, prestasi) makin sering muncul
+        if (c.id === "era:E3" || c.id === "feat:ASING" || c.id === "pos:FW") w *= 0.6;
+        if (recentSet && recentSet.has(c.id)) w *= 0.1;
+        return w;
+      };
+      const tot = p.reduce((s, c) => s + weightOf(c), 0);
       let r = rng() * tot;
       let k = 0;
       for (; k < p.length; k++) {
-        r -= W[p[k].type] || 1;
+        r -= weightOf(p[k]);
         if (r <= 0) break;
       }
       res.push(p.splice(Math.min(k, p.length - 1), 1)[0]);
@@ -265,41 +308,51 @@
   function generateGrid(min = 2, seedStr = null, style = "mixed") {
     const cfg = STYLES[style] || STYLES.mixed;
     const rng = seedStr ? mulberry32(hashStr(String(seedStr))) : Math.random;
+    const recentSet = seedStr ? null : new Set(recentQueue);
     let best = null;
     let bestScore = -Infinity;
-    for (let i = 0; i < 20; i++) {
-      const g = generateOne(min, rng, cfg);
+    for (let i = 0; i < 6; i++) {
+      const g = generateOne(min, rng, cfg, recentSet);
       const all = g.rows.concat(g.cols);
-      const distinctTypes = new Set(all.map((c) => c.type)).size;
-      const broad = all.filter((c) => c.id === "feat:T" || c.id === "era:E2").length;
-      const hasTmOrFeat = all.some((c) => c.type === "teammate" || c.type === "feat") ? 1 : 0;
-      const hasNat = all.some((c) => c.type === "nation") ? 1 : 0;
-      const score = distinctTypes * 2.5 + hasTmOrFeat * 1.5 + hasNat * 1.2 - broad * 0.9 + rng() * 3.5;
+      const repeats = recentSet ? all.filter((c) => recentSet.has(c.id)).length : 0;
+      const score = -repeats * 4 + rng() * 3;
       if (score > bestScore) {
         bestScore = score;
         best = g;
       }
     }
+    if (!seedStr && best) {
+      for (const c of best.rows.concat(best.cols)) {
+        recentQueue.push(c.id);
+        if (recentQueue.length > MAX_RECENT) recentQueue.shift();
+      }
+    }
     return best;
   }
 
-  function generateOne(min, rng, cfg) {
+  function generateOne(min, rng, cfg, recentSet) {
     const W = cfg.weights;
     for (let m = min; m >= 1; m--) {
       for (let a = 0; a < 9000; a++) {
-        const rows = pickWeighted(active, 3, rng, W);
+        const rows = pickWeighted(active, 3, rng, W, recentSet);
         const cand = active.filter((c) => !rows.includes(c) && rows.every((r) => compatible(r, c) && M[r.idx][c.idx] >= m));
         if (cand.length < 3) continue;
-        const cols = pickWeighted(cand, 3, rng, W);
+        const cols = pickWeighted(cand, 3, rng, W, recentSet);
         const all = rows.concat(cols);
         const count = (t) => all.filter((c) => c.type === t).length;
         const clubs = count("club");
         if (clubs < cfg.minClub || clubs > cfg.maxClub) continue;
-        if (count("pos") > 1 || count("era") > 1 || count("teammate") > 1 || count("nation") > 2 || count("feat") > 3) continue;
+        if (count("pos") > 1 || count("era") > 1 || count("teammate") > 1 || count("clubreg") > 1 || count("nation") > 2 || count("feat") > 3) continue;
         // Hindari negara & benuanya sendiri muncul bersamaan di grid (mis. BELANDA & EROPA)
         const natsOnGrid = all.filter((c) => c.id.startsWith("nat:")).map((c) => c.id.slice(4));
         const regsOnGrid = all.filter((c) => c.id.startsWith("reg:")).map((c) => c.id.slice(4));
         if (natsOnGrid.some((nc) => regsOnGrid.some((rg) => (rg === "ASEAN" ? ASEAN_CODES : REGIONS[rg].codes).includes(nc)))) continue;
+        // Hindari klub & wilayah klubnya muncul bersamaan di sisi yang sama juga
+        const clubsOnGrid = all.filter((c) => c.type === "club").map((c) => c.id.slice(5));
+        const cregsOnGrid = all.filter((c) => c.type === "clubreg").map((c) => c.id.slice(5));
+        if (clubsOnGrid.some((cl) => cregsOnGrid.some((cr) => CLUB_REG_MAP[cr].includes(cl)))) continue;
+        // Hindari KELANA 4+ & PETUALANG 5+ bersamaan di 1 grid
+        if (all.some((c) => c.id === "feat:KELANA") && all.some((c) => c.id === "feat:PETUALANG")) continue;
         // Hindari 2 kategori berjenis sama di 1 sisi kecuali klub
         const dupAxis = (arr) => {
           const seen = {};
@@ -316,10 +369,10 @@
     }
     // Fallback longgar jika syarat sangat ketat
     for (let a = 0; a < 5000; a++) {
-      const rows = pickWeighted(active, 3, rng, W);
+      const rows = pickWeighted(active, 3, rng, W, null);
       const cand = active.filter((c) => !rows.includes(c) && rows.every((r) => compatible(r, c) && M[r.idx][c.idx] >= 1));
       if (cand.length < 3) continue;
-      const cols = pickWeighted(cand, 3, rng, W);
+      const cols = pickWeighted(cand, 3, rng, W, null);
       return { rows, cols };
     }
     throw new Error("Gagal membuat grid");

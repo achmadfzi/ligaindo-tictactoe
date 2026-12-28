@@ -713,7 +713,7 @@
 
   function renderSideStats() {
     const clubs = new Set(PLAYERS.flatMap((p) => p.clubs)).size;
-    $("#side-stats").innerHTML = `<b>${PLAYERS.length.toLocaleString("id-ID")}</b> pemain<br><b>${clubs}</b> klub Liga Indonesia<br><b>${C.all.length}</b> kategori aktif<br><span style="font-size:12px">Sumber: kurasi + Transfermarkt API</span>`;
+    $("#side-stats").innerHTML = `<b>${PLAYERS.length.toLocaleString("id-ID")}</b> pemain<br><b>${clubs}</b> klub Liga Indonesia<br><b>${C.all.length}</b> kategori aktif<br><span style="font-size:12px">Sumber: Transfermarkt + Arsip 95–07</span>`;
     $$(".side-item").forEach((b) => b.classList.remove("active"));
     const key = S.view === "home" ? "home" : `new-${S.mode}`;
     const a = $(`.side-item[data-action="${key}"]`);
