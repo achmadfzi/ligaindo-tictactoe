@@ -76,10 +76,22 @@
     PAR: "PARAGUAY",
     MNE: "MONTENEGRO",
     ESP: "SPANYOL",
+    POR: "PORTUGAL",
+    FRA: "PRANCIS",
+    ENG: "INGGRIS",
+    ITA: "ITALIA",
     CRO: "KROASIA",
     MLI: "MALI",
     URY: "URUGUAY",
     CIV: "P. GADING",
+    PHI: "FILIPINA",
+    SGP: "SINGAPURA",
+    GHA: "GHANA",
+    COL: "KOLOMBIA",
+    BIH: "BOSNIA",
+    MKD: "MAKEDONIA U.",
+    LBN: "LEBANON",
+    UZB: "UZBEKISTAN",
   };
   Object.entries(NATION_LABELS).forEach(([code, label]) => {
     const n = NATIONS[code];

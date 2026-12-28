@@ -713,7 +713,7 @@
 
   function renderSideStats() {
     const clubs = new Set(PLAYERS.flatMap((p) => p.clubs)).size;
-    $("#side-stats").innerHTML = `<b>${PLAYERS.length.toLocaleString("id-ID")}</b> pemain<br><b>${clubs}</b> klub Liga Indonesia<br><b>${C.all.length}</b> kategori aktif<br><span style="font-size:12px">Sumber: kurasi + Wikidata</span>`;
+    $("#side-stats").innerHTML = `<b>${PLAYERS.length.toLocaleString("id-ID")}</b> pemain<br><b>${clubs}</b> klub Liga Indonesia<br><b>${C.all.length}</b> kategori aktif<br><span style="font-size:12px">Sumber: kurasi + Transfermarkt API</span>`;
     $$(".side-item").forEach((b) => b.classList.remove("active"));
     const key = S.view === "home" ? "home" : `new-${S.mode}`;
     const a = $(`.side-item[data-action="${key}"]`);
@@ -1113,7 +1113,9 @@
           const slice = filtered.slice(0, MAX);
           const rows = slice.map((p) => {
               const nat = D.NATIONS[p.origin] || { flag: "🏳️", name: p.origin };
-              const clubs = p.clubs.map((c) => `<span class="chip">${esc(D.CLUBS[c].short)}</span>`).join("");
+              const clubs = p.clubs.length
+                ? p.clubs.map((c) => `<span class="chip">${esc(D.CLUBS[c].short)}</span>`).join("")
+                : `<span class="hint">Luar Negeri</span>`;
               const tags = Object.keys(p.tags).map((k) => tagChip[k] ? `<span class="chip ${tagChip[k][0]}">${tagChip[k][1]}</span>` : "").join("");
               return `<tr><td>${nat.flag} <b>${esc(p.name)}</b></td><td>${posName[p.pos]}</td><td>${clubs}</td><td>${tags}</td></tr>`;
             });
