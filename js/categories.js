@@ -46,6 +46,9 @@
   const teammateBadge = (num, bg1, bg2) =>
     `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="${bg1}" stroke="#fff" stroke-width="4"/><path d="M20 84 Q50 56 80 84" fill="${bg2}" opacity=".85"/><circle cx="50" cy="34" r="14" fill="#f3c9a0"/><path d="M36 31 Q50 18 64 31 Q62 21 50 19 Q38 21 36 31 Z" fill="#1f1f1f"/><text x="50" y="82" text-anchor="middle" font-family="'Bebas Neue', Impact, sans-serif" font-size="27" fill="#fff" stroke="rgba(0,0,0,.4)" stroke-width="1">#${num}</text></svg>`;
 
+  const coachBadge = (init, bg1, bg2) =>
+    `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="${bg1}" stroke="#c6f432" stroke-width="4"/><path d="M22 86 L38 58 L50 68 L62 58 L78 86 Z" fill="${bg2}"/><polygon points="46,60 54,60 52,78 48,78" fill="#c6f432"/><circle cx="50" cy="35" r="14" fill="#f3c9a0"/><path d="M36 32 Q50 19 64 32 Q60 22 50 21 Q40 22 36 32 Z" fill="#444"/><text x="50" y="90" text-anchor="middle" font-family="'Bebas Neue', Impact, sans-serif" font-size="18" fill="#fff" letter-spacing="1">${init}</text></svg>`;
+
   // ---------- Kategori ----------
   const cats = [];
 
@@ -169,13 +172,13 @@
     test: (p) => p.clubs.length >= 5,
   });
 
-  // Kategori Wilayah Klub Indonesia (unik khas Liga Indonesia!)
+  // Kategori Wilayah Klub Indonesia (mencakup semua 42 klub!)
   const CLUB_REGIONS = [
-    ["JATIM", "KLUB JAWA TIMUR", "🌋", ["arema", "persebaya", "persik", "persela", "madura", "petrokimia"], "Arema, Persebaya, Persik, Persela, Madura United, atau Petrokimia Putra"],
-    ["SUMATERA", "KLUB SUMATERA", "🐅", ["sriwijaya", "semenpadang", "psms"], "Sriwijaya FC, Semen Padang, atau PSMS Medan"],
-    ["KALIMANTAN", "KLUB KALIMANTAN", "🌴", ["borneo", "barito", "mitra", "persiba"], "Borneo FC, Barito Putera, Mitra Kukar, atau Persiba Balikpapan"],
-    ["TIMUR", "KLUB IND. TIMUR", "🌅", ["psm", "persipura", "bali", "malut"], "PSM Makassar, Persipura Jayapura, Bali United, atau Malut United"],
-    ["JATENG", "KLUB JATENG/DIY", "🏛️", ["psis", "pss", "persis"], "PSIS Semarang, PSS Sleman, atau Persis Solo"],
+    ["JATIM", "KLUB JAWA TIMUR", "🌋", ["arema", "persebaya", "persik", "persela", "madura", "petrokimia", "deltras", "persema"], "Arema, Persebaya, Persik, Persela, Madura United, Deltras, Persema, atau Petrokimia Putra"],
+    ["SUMATERA", "KLUB SUMATERA", "🐅", ["sriwijaya", "semenpadang", "psms", "psps", "persiraja", "badaklampung"], "Sriwijaya FC, Semen Padang, PSMS Medan, PSPS Pekanbaru, Persiraja, atau Badak Lampung"],
+    ["KALIMANTAN", "KLUB KALIMANTAN", "🌴", ["borneo", "barito", "mitra", "persiba", "persisam", "kalteng"], "Borneo FC, Barito Putera, Mitra Kukar, Persiba Balikpapan, Persisam, atau Kalteng Putra"],
+    ["TIMUR", "KLUB IND. TIMUR", "🌅", ["psm", "persipura", "bali", "malut", "persiwa", "persidafon", "psbs"], "PSM Makassar, Persipura, Bali United, Malut United, Persiwa, Persidafon, atau PSBS Biak"],
+    ["JATENG", "KLUB JATENG/DIY", "🏛️", ["psis", "pss", "persis", "psim", "persijap"], "PSIS Semarang, PSS Sleman, Persis Solo, PSIM Yogyakarta, atau Persijap Jepara"],
   ];
   const CLUB_REG_MAP = Object.fromEntries(CLUB_REGIONS.map(([k, , , list]) => [k, list]));
   CLUB_REGIONS.forEach(([k, label, ic, list, descClubs]) =>
@@ -204,6 +207,25 @@
       name: label,
       desc,
       icon: () => teammateBadge(num, c1, c2),
+      test: (p) => !!p.tags[k],
+    })
+  );
+
+  // Kategori "Dilatih ..." (seperti MANAGED BY MOURINHO di Footy Tiki-Taka-Toe)
+  [
+    ["C_STY", "DILATIH STY", "STY", "#991b1b", "#1f2937", "<b>Dilatih Shin Tae-yong</b>: pemain yang pernah ditangani Shin Tae-yong di Timnas Indonesia senior (2020–2025)."],
+    ["C_TECO", "DILATIH TECO", "TECO", "#b91c1c", "#111827", "<b>Dilatih Stefano Cugurra (Teco)</b>: pernah dilatih Teco di Persija Jakarta (2017–2018) atau Bali United (2019–2025)."],
+    ["C_HODAK", "DILATIH HODAK", "BH", "#1d4ed8", "#0f172a", "<b>Dilatih Bojan Hodak</b>: pernah dilatih Bojan Hodak di PSM Makassar (2020) atau Persib Bandung (2023–2026)."],
+    ["C_RD", "DILATIH RD", "RD", "#854d0e", "#1e293b", "<b>Dilatih Rahmad Darmawan</b>: pernah dilatih Coach RD di Persikota, Persipura, Sriwijaya, Persija, Pelita Jaya, Arema, Persebaya, Mitra Kukar, Madura Utd, RANS, atau Barito Putera."],
+    ["C_JACKSEN", "DILATIH JACKSEN", "JFT", "#166534", "#111827", "<b>Dilatih Jacksen F. Tiago</b>: pernah dilatih Coach Jacksen di Persebaya, Persita, Persik, Persipura, Barito Putera, atau Persis Solo."],
+  ].forEach(([k, label, init, c1, c2, desc]) =>
+    cats.push({
+      id: "coach:" + k,
+      type: "coach",
+      label,
+      name: label,
+      desc,
+      icon: () => coachBadge(init, c1, c2),
       test: (p) => !!p.tags[k],
     })
   );
@@ -237,7 +259,7 @@
 
   function compatible(a, b) {
     if (a === b) return false;
-    if (a.type === b.type && (a.type === "nation" || a.type === "pos" || a.type === "era" || a.type === "teammate" || a.type === "clubreg")) return false;
+    if (a.type === b.type && (a.type === "nation" || a.type === "pos" || a.type === "era" || a.type === "teammate" || a.type === "coach" || a.type === "clubreg")) return false;
     const ids = [a.id, b.id];
     if (ids.includes("feat:KELANA") && ids.includes("feat:PETUALANG")) return false;
     if (ids.includes("feat:ASING") && (a.type === "nation" || b.type === "nation" || ids.includes("feat:N") || ids.includes("feat:P") || ids.includes("feat:A") || ids.includes("feat:T"))) return false;
@@ -271,11 +293,11 @@
   }
 
   // Gaya variasi grid:
-  // Bobot disetel merata agar tidak ada kategori kecil (rekan setim / era / posisi) yang mendominasi papan.
+  // Bobot disetel merata agar semua 100+ kategori bergantian muncul secara seimbang.
   const STYLES = {
-    mixed:   { minClub: 1, maxClub: 4, weights: { club: 1.5, clubreg: 1.3, nation: 1.6, feat: 1.3, teammate: 0.4, era: 0.6, pos: 0.45 } },
-    nonclub: { minClub: 0, maxClub: 1, weights: { club: 0.35, clubreg: 1.7, nation: 1.9, feat: 1.7, teammate: 0.65, era: 0.85, pos: 0.65 } },
-    clubs:   { minClub: 5, maxClub: 6, weights: { club: 8.0, clubreg: 0.8, nation: 0.6, feat: 0.5, teammate: 0.25, era: 0.3, pos: 0.2 } },
+    mixed:   { minClub: 1, maxClub: 4, weights: { club: 1.4, clubreg: 1.3, nation: 1.5, feat: 1.25, teammate: 0.4, coach: 0.55, era: 0.55, pos: 0.45 } },
+    nonclub: { minClub: 0, maxClub: 1, weights: { club: 0.3, clubreg: 1.6, nation: 1.8, feat: 1.6, teammate: 0.65, coach: 0.85, era: 0.8, pos: 0.6 } },
+    clubs:   { minClub: 5, maxClub: 6, weights: { club: 8.0, clubreg: 0.8, nation: 0.6, feat: 0.5, teammate: 0.2, coach: 0.25, era: 0.3, pos: 0.2 } },
   };
 
   // Memori anti-ulang agar 3 ronde dalam 1 babak selalu terasa segar dan tidak mengulang kategori yang sama
@@ -342,7 +364,7 @@
         const count = (t) => all.filter((c) => c.type === t).length;
         const clubs = count("club");
         if (clubs < cfg.minClub || clubs > cfg.maxClub) continue;
-        if (count("pos") > 1 || count("era") > 1 || count("teammate") > 1 || count("clubreg") > 1 || count("nation") > 2 || count("feat") > 3) continue;
+        if (count("pos") > 1 || count("era") > 1 || count("teammate") > 1 || count("coach") > 1 || count("clubreg") > 1 || count("nation") > 2 || count("feat") > 3) continue;
         // Hindari negara & benuanya sendiri muncul bersamaan di grid (mis. BELANDA & EROPA)
         const natsOnGrid = all.filter((c) => c.id.startsWith("nat:")).map((c) => c.id.slice(4));
         const regsOnGrid = all.filter((c) => c.id.startsWith("reg:")).map((c) => c.id.slice(4));
